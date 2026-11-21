@@ -39,3 +39,6 @@ Both local handoffs were read and reconciled. Their unique current direction is 
 
 ## Local review preparation, 2026-11-21
 Sam authorized a local side-branch commit and local preview for review. The candidate is prepared on codex/freeze-reference-review; push and hosted deployment remain pending. The November 20 receipt above describes the pre-commit validation checkpoint. The local preview serves docs/ on loopback only; it does not refresh vendor data or activate provider calls.
+
+## Local preview correction, 2026-11-21
+Sam reported that the freeze was only apparent on About. The notice had been inserted before the fixed navigation, outside the content container that reserves header space. Move it inside that container on all pages with navigation; redirect pages without navigation retain the body fallback. A placement regression failed before the correction and passes afterward. All 382 offline tests and the 208-file publication manifest check passed; canonical data remains unchanged. The running local preview serves the corrected placement on the homepage, implementations, About and a nested capability page. This is structural and HTTP verification, not independent browser-rendered acceptance.

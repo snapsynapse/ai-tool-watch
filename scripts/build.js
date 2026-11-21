@@ -5282,7 +5282,11 @@ function main() {
             else if (entry.isFile() && entry.name.endsWith('.html')) {
                 const html = fs.readFileSync(file, 'utf8');
                 const notice = `<aside aria-label="Reference status" style="padding:1rem;background:#fff3cd;color:#302600;border-bottom:2px solid #806000;font:1rem/1.5 system-ui">${escapeHTML(REFERENCE_STATUS.notice)}</aside>`;
-                fs.writeFileSync(file, html.replace(/<body\b[^>]*>/i, body => `${body}\n${notice}`));
+                // Shared containers reserve space for fixed navigation at each breakpoint.
+                // Keep the notice inside that offset, rather than behind the header.
+                const container = /<(?:div|main)\b[^>]*class="[^"]*\bcontainer\b[^"]*"[^>]*>/i;
+                const entryPoint = container.test(html) ? container : /<body\b[^>]*>/i;
+                fs.writeFileSync(file, html.replace(entryPoint, opening => `${opening}\n${notice}`));
             }
         }
     }

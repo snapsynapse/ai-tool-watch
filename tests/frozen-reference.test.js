@@ -53,3 +53,14 @@ test('no workflow has a scheduled trigger and manual deployment remains availabl
     assert.match(build, /^  workflow_dispatch:/m);
     assert.doesNotMatch(build, /^  workflow_run:/m);
 });
+
+test('freeze notices sit inside the content offset below fixed navigation', () => {
+    for (const file of files(DOCS).filter(file => file.endsWith('.html'))) {
+        const html = fs.readFileSync(file, 'utf8');
+        if (!html.includes('<header')) continue;
+        const container = /<(?:div|main)\b[^>]*class="[^"]*\bcontainer\b[^"]*"[^>]*>/.exec(html);
+        assert.ok(container, `No content offset found: ${file}`);
+        assert.ok(html.indexOf('aria-label="Reference status"') > container.index,
+            `Freeze notice is above the content offset and can be covered by fixed navigation: ${file}`);
+    }
+});
