@@ -1,11 +1,16 @@
 {
   "meta": {
-    "generated": "2026-11-20T08:06:13.050Z",
+    "generated": "2026-11-20T17:45:14.232Z",
     "version": "1.0",
     "frozen_on": "2026-10-11",
     "reason": "Scope narrowed to hosted consumer AI products from providers with roughly 1% or greater public market share, and maintenance was slimmed. Self-hosted runtimes and open-model access records fall outside that line, so they were frozen rather than kept current.",
     "page": "https://aitool.watch/archive.html",
-    "count": 11
+    "count": 11,
+    "reference": {
+      "status": "frozen",
+      "frozen_on": "2026-11-20",
+      "notice": "Frozen reference since 2026-11-20. Updates and scheduled verification have stopped. Claims retain their original verification dates and may be outdated. Build timestamps do not indicate source verification."
+    }
   },
   "model_access": [
     {

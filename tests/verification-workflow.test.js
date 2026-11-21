@@ -94,8 +94,9 @@ test('zero is a valid CLI exit code, but a missing or invalid actual CLI outcome
     assert.equal(finalizer.finalStatus(input({ cliExitCode: '0', cliOutcome: 'unexpected' })).terminalStatus, 'failed');
 });
 
-test('workflow preserves schedule, uses safe array argv, and uploads evidence before final failure enforcement', () => {
-    assert.match(workflow, /cron: '0 1 \* \* 2,5'/);
+test('frozen workflow is manual, uses safe array argv, and uploads evidence before final failure enforcement', () => {
+    assert.doesNotMatch(workflow, /^\s+schedule:/m);
+    assert.match(workflow, /^  workflow_dispatch:/m);
     assert.match(workflow, /args=\(--verbose\)/);
     assert.match(workflow, /node scripts\/verify-features\.js "\$\{args\[@\]\}"/);
     // The repository finisher regenerates evidence, docs/ and the publication

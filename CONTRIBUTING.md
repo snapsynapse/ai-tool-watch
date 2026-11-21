@@ -1,5 +1,7 @@
 # Contributing to AI Tool Watch
 
+The reference is frozen since 2026-11-20. The contribution procedures below are historical mechanics, not an active refresh queue. Routine data updates and new-product admission are held. Preservation fixes need owner review and must retain original evidence and verification dates. See [freeze operations](design/FREEZE.md).
+
 Thank you for helping keep this resource accurate! This guide explains how to contribute.
 
 ## Types of Contributions

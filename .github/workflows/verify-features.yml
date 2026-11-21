@@ -1,9 +1,7 @@
 name: Verify Features
 
 on:
-  # Twice weekly - Monday and Thursday at 6pm Pacific (Tue/Fri 01:00 UTC)
-  schedule:
-    - cron: '0 1 * * 2,5'
+  # Frozen reference: manual use only; no scheduled execution.
   workflow_dispatch:
     inputs:
       platform:

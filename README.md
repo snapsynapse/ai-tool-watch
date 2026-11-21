@@ -2,6 +2,8 @@
 [![Latest release](https://img.shields.io/github/v/release/snapsynapse/ai-tool-watch)](https://github.com/snapsynapse/ai-tool-watch/releases/latest)
 # AI Tool Watch
 
+Frozen reference since 2026-11-20. Updates and scheduled verification have stopped. The website, JSON API and local MCP remain available as dated references. Claims retain their original verification dates and may be outdated. Build timestamps do not indicate source verification. See [freeze operations](design/FREEZE.md).
+
 **Plain-English reference for AI capabilities, plans, constraints, and implementations — for humans and agents.**
 
 ![AI Tool Watch](imgs/og.png)
@@ -10,11 +12,11 @@
 
 ## Who this is for
 
-Anyone — humans or agents — who needs current, plain-English answers about AI tool capabilities, plan gates, and constraints before committing to a tool.
+Anyone — humans or agents — who needs historical, plain-English records about AI tool capabilities, plan gates, and constraints before committing to a tool.
 
 ## What problem it solves
 
-AI tool capabilities, plan limits, and constraints change constantly and are scattered across marketing pages. AI Tool Watch is a single, verified, plain-English reference for humans and agents.
+AI tool capabilities, plan limits, and constraints change constantly and are scattered across marketing pages. AI Tool Watch is a frozen, evidence-backed, plain-English reference for humans and agents.
 
 ## Canonical URL
 
@@ -22,12 +24,12 @@ https://aitool.watch/
 
 ## What is this?
 
-A single source of truth for answering questions like:
+Historical examples recorded in the snapshot (not current advice):
 - "Is ChatGPT Agent Mode available on the $8/mo plan?" (No, Plus or higher)
 - "Can I use Claude Cowork on Windows?" (Yes, macOS and Windows x64)
 - "Can I use Gemini Deep Research on the free tier?" (Yes, about 5 reports a month)
 
-Built for AI facilitators, educators, developers, and AI agents that need accurate, current information about AI tool availability. Browse the site, query the JSON API, or connect an agent via MCP.
+Built for AI facilitators, educators, developers, and AI agents that need dated information about AI tool availability. Browse the site, query the JSON API, or connect an agent via MCP.
 
 ## How it's built
 
@@ -35,7 +37,7 @@ There is no database, no framework, and no dependencies. Every piece of data liv
 
 That's the whole stack: markdown files, one build script, and Git.
 
-Contributing doesn't require a dev environment. You edit a `.md` or `.yml` file, open a PR, and CI rebuilds the site. If you can read a markdown table, you can read (and fix) the data. See [design/ARCHITECTURE_PATTERNS.md](design/ARCHITECTURE_PATTERNS.md) for the full architectural rationale.
+Contributing doesn't require a dev environment. You edit a `.md` or `.yml` file, open a PR, and CI validates the candidate. Deployment requires explicit manual dispatch. If you can read a markdown table, you can read (and fix) the data. See [design/ARCHITECTURE_PATTERNS.md](design/ARCHITECTURE_PATTERNS.md) for the full architectural rationale.
 
 ## What's covered
 
@@ -77,11 +79,11 @@ Scope criteria and watchlist: [design/SCOPE.md](design/SCOPE.md), [design/WATCHL
 - **JSON API** — 10 stable files at `docs/api/v1/` covering all entity types and derived views ([usage guide](docs/api/v1/USAGE.md))
 - **MCP server** — 15 read-only tools via `scripts/mcp-server.js` for agent-queryable access (config: `mcp.json`). Dual-era: speaks MCP spec 2026-07-28 (stateless, `server/discover`, cacheable tool lists) and legacy 2024-11-05 in the same process. Error responses follow the [Graceful Boundaries](https://github.com/snapsynapse/graceful-boundaries) pattern with structured refusal and constructive guidance.
 
-### Automation
+### Manual operations
 
-- **Multi-model verification** — Four-model cascade cross-checks data with a human review gate (scheduled paid runs require approval)
-- **Link integrity** — Weekly URL validation across all evidence sources
-- **Staleness tracking** — Features not re-verified within 7 days are flagged for the next run
+- Local ontology, claim, publication and offline test checks remain available.
+- Build and Deploy validates pushes and pull requests; only explicit manual dispatch deploys from main.
+- Verification and link-check schedules are removed. Their hosted workflows remain disabled until the schedule-free definitions are delivered; link checking can then be enabled for manual use. Paid verification remains held.
 
 ## Accessibility
 
@@ -104,17 +106,15 @@ Production pages use PostHog for cookieless site-use measurement in the shared S
 
 See [SECURITY.md](SECURITY.md) for the exact client-side configuration and data boundary.
 
-## How data stays current
+## Reading the frozen data
 
-The verification workflow checks the due inventory on schedule, and each run, scheduled or manual, can query Gemini, Perplexity, Grok, and Claude within repository spend caps. Models are skipped when verifying their own vendor's products. A change is only flagged when enough independent evidence agrees. Nothing is auto-merged; confirmed changes are surfaced as GitHub issues for human review.
+The reference is no longer refreshed. Use each record's original Verified and Checked dates and primary sources to judge its age. Unresolved findings remain unresolved. Recheck vendor sources independently before relying on prices, availability or entitlements.
 
-Link integrity is checked every Saturday. Features carry a `Checked` date; anything older than 7 days is prioritized in the next run.
-
-See [VERIFICATION.md](VERIFICATION.md) for full documentation, commands, and API key setup.
+[VERIFICATION.md](VERIFICATION.md) describes the historical verification machinery. Its commands can incur charges; freezing does not authorize running them.
 
 ## Contributing
 
-Found outdated info? Want to add a feature? See [CONTRIBUTING.md](CONTRIBUTING.md).
+Routine factual updates and new features are frozen. For preservation fixes, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Quick version:
 1. Edit the relevant record in `data/platforms/`, `data/products/`, or `data/implementations/` (records under `data/archive/` are frozen; don't edit them)
