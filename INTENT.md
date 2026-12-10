@@ -1,4 +1,6 @@
 # AI Tool Watch intent
+
+Project status: Inactive (repostatus.org), as of 2026-12-10.
 ## Frozen reference, 2026-11-20
 Sam selected freeze first, retaining the website, JSON API and local read-only MCP as dated references. This supersedes the maintenance, scheduled-verification activation, distribution and year-end continuation plans below. The GitHub repository remains unarchived; archiving is a separate later decision.
 Updates and scheduled verification stop. Preserve all source records, evidence, Verified and Checked dates, and the earlier 2026-10-11 archive. Freeze is not a claim that the data was verified on November 20. Build timestamps describe artifact generation only. Show the frozen status across human and machine surfaces.
