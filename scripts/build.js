@@ -2038,7 +2038,7 @@ function renderRecordSection() {
             <dl class="facts">
                 <dt>Status</dt><dd>${RECORD.status_word} reference since <time datetime="${RECORD.frozen_on.slice(0, 7)}">${RECORD.frozen_on_long}</time>. Every claim keeps its original verification date.</dd>
                 <dt>Origin</dt><dd>${escapeHTML(RECORD.origin)}</dd>
-                <dt>Releases</dt><dd>Last tagged release <a href="${REPO_URL}/releases/tag/${RECORD.final_release}" target="_blank" rel="noopener">${RECORD.final_release}</a>, <time datetime="${RECORD.final_release_date.slice(0, 7)}">${RECORD.final_release_date_long}</time>. Data and site updates continued untagged until the freeze.</dd>
+                <dt>Releases</dt><dd>Final release <a href="${REPO_URL}/releases/tag/${RECORD.final_release}" target="_blank" rel="noopener">${RECORD.final_release}</a>, <time datetime="${RECORD.final_release_date.slice(0, 7)}">${RECORD.final_release_date_long}</time>, the frozen-reference rollup. Earlier releases ran from v1.0.0 to v4.1.0, February to April 2026.</dd>
                 <dt>License</dt><dd>${RECORD.license}</dd>
                 <dt>Code</dt><dd><a href="${REPO_URL}" target="_blank" rel="noopener">${REPO_URL.replace(/^https:\/\//, '')}</a></dd>
             </dl>
@@ -4920,7 +4920,7 @@ ${REFERENCE_STATUS.notice}
 
 Status: ${RECORD.status_word}, ${RECORD.frozen_on}. ${RECORD.reason[0]}
 Record video: ${SITE_URL}#record-video, number ${RECORD.playlist_position} in the "for the record" series playlist, https://youtube.com/playlist?list=${RECORD.playlist_id}
-Last tagged release: ${RECORD.final_release} (${RECORD.final_release_date}); data and site updates continued untagged until the freeze. Code: ${REPO_URL}
+Final release: ${RECORD.final_release} (${RECORD.final_release_date}), the frozen-reference rollup; earlier releases ran from v1.0.0 to v4.1.0, February to April 2026. Code: ${REPO_URL}
 
 Preserved by Snap Synapse. Every claim retains its primary source and original last-verified date.
 
