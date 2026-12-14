@@ -11,7 +11,7 @@ A plain-English reference for AI tool capabilities, plan gates, and constraints 
 - Zero runtime dependencies. No framework, no database. `package.json` only describes the unpublished MCP package (version 4.2.0, aligned with the release line); it has no dependencies or build scripts.
 - Plain Markdown + YAML data files under `data/`.
 - A single Node.js script (`scripts/build.js`) generates the entire static site (HTML, JSON API, bridge pages, sitemap) into `docs/`.
-- Deployed to GitHub Pages via GitHub Actions on push to `main` and after each completed Verify Features run.
+- Deployed to GitHub Pages via GitHub Actions only on manual dispatch of Build and Deploy from `main` (see CI below).
 
 ## Directory layout
 
@@ -28,7 +28,7 @@ A plain-English reference for AI tool capabilities, plan gates, and constraints 
 - Edit **source**, never generated output: `data/`, `scripts/`, `skills/src/`, docs at repo root (`README.md`, `AGENTS.md`, etc.) are safe to hand-edit. `docs/` (the build output directory) is not, except where noted otherwise in `AGENTS.md`.
 - After editing `scripts/build.js` or anything under `data/`, regenerate with `node scripts/prepare-publication.js` — the canonical finisher — and commit source + regenerated `docs/` together. `node scripts/build.js` alone is not enough: it does not write `docs/publication-manifest.json`, so the commit ships a stale manifest and fails CI.
 - Evidence links must be included or preserved when updating a platform record.
-- Key `scripts/build.js` landmarks (per `AGENTS.md`): `renderSharedFooter()` (~line 1127), `Organization` JSON-LD blocks (search `"@id": "https://snapsynapse.com/#organization"`), `agents.json` generator (~line 4602, `maintainer` field ~4620), `llms.txt` generator (~line 4498).
+- Key `scripts/build.js` landmarks (search by name; line numbers drift): `renderSharedFooter()`, `Organization` JSON-LD blocks (`"@id": "https://snapsynapse.com/#organization"`), `generateAgentsJson()` (`maintainer` field), `generateLlmsTxt()`, the project record (`renderRecordHead/Top/Section/Script`, values in `scripts/record.js`), and `labelFrozenPages()` (the freeze notice on every page). Templates with their own footers: `scripts/templates/definitions.html` and `scripts/templates/pattern.html`.
 - MIT-licensed, stewarded by Snap Synapse LLC, authored by Sam Rogers. Not a PAICE.work dependency (removed 2026-09-22). Purpose, invariants, and the current review decision live in `INTENT.md`.
 
 ## Build / validate / test (from docs — do not execute without explicit instruction)
