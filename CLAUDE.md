@@ -4,11 +4,11 @@ Agent guidance for working in this repo. See `AGENTS.md` for the canonical build
 
 ## Purpose
 
-A plain-English, verified reference for AI tool capabilities, plan gates, and constraints — for humans and agents. Canonical URL: https://aitool.watch/. Covers 18 capabilities and ~87 implementations across hosted products at roughly 1% or greater market share: ChatGPT, Claude, Copilot, Gemini, Perplexity, Grok, and Meta AI. Self-hosted runtimes and the 11 open-model access records were frozen on 2026-10-11 (see `data/archive/` and `docs/archive.html`).
+A plain-English reference for AI tool capabilities, plan gates, and constraints — for humans and agents. Frozen reference since 2026-11-20: updates and scheduled verification have stopped, and every claim keeps its original Verified and Checked dates. Canonical URL: https://aitool.watch/. The home page carries the project record (legacy video, transcript, why it ended, facts). Covers 18 capabilities and ~87 implementations across hosted products at roughly 1% or greater market share: ChatGPT, Claude, Copilot, Gemini, Perplexity, Grok, and Meta AI. Self-hosted runtimes and the 11 open-model access records were frozen on 2026-10-11 (see `data/archive/` and `docs/archive.html`).
 
 ## Stack
 
-- Zero dependencies. No framework, no database, no `package.json`.
+- Zero runtime dependencies. No framework, no database. `package.json` only describes the unpublished MCP package (version 4.2.0, aligned with the release line); it has no dependencies or build scripts.
 - Plain Markdown + YAML data files under `data/`.
 - A single Node.js script (`scripts/build.js`) generates the entire static site (HTML, JSON API, bridge pages, sitemap) into `docs/`.
 - Deployed to GitHub Pages via GitHub Actions on push to `main` and after each completed Verify Features run.
@@ -59,18 +59,14 @@ Tests live under `tests/*.test.js`. CI runs them via `node scripts/test-offline.
 
 If `tests/publication-manifest.test.js` fails with `artifact hash mismatch for agents.json`, the cause is almost always a stale `docs/publication-manifest.json`, not `agents.json`. `scripts/verify-publication-manifest.js` reports the first mismatching entry in sorted path order, so a manifest left behind by a bare `build.js` run surfaces under the alphabetically earliest generated file. Re-run `node scripts/prepare-publication.js` and commit the regenerated manifest.
 
-CI (`.github/workflows/`): `build.yml` (build + deploy, push/PR to main, and after each completed Verify Features run), `verify-features.yml` (four-model cascade, Mon/Thu evening Pacific, 40 features per scheduled run; a schedule runs paid calls only when `FRESHNESS_SCHEDULED_VERIFICATION=approved`, and every paid run needs the `FRESHNESS_MAX_*` spend bounds; its staleness job opens the stale-features issue), `check-links.yml` (weekly, Saturdays), `scan-secrets.yml` (push/PR to main). `deploy-ftp.yml` and `evidence-alerts.yml` were retired 2026-10-11.
+CI (`.github/workflows/`): `build.yml` (validates and prepares on push/PR to main; deploys to GitHub Pages only on manual `workflow_dispatch` from main, never commits back to main, and waits for the Pages artifact to be listed before deploying), `verify-features.yml` (manual only, no schedule; disabled on GitHub and kept disabled because dispatch can incur provider charges), `check-links.yml` (manual only, no schedule; enabled on GitHub), `scan-secrets.yml` (push/PR to main), `notification-email-canary.yml` (manual, data-free). `deploy-ftp.yml` and `evidence-alerts.yml` were retired 2026-10-11.
 
-## Current state (as of 2026-10-11)
+Deploying: `env -u GH_TOKEN gh workflow run "Build and Deploy" --ref main`, then compare the live `publication-manifest.json` with the run's `reviewed-publication` artifact. The env `GH_TOKEN` lacks `workflow` scope; use the keyring login (`env -u GH_TOKEN`, and credential helper `!env -u GH_TOKEN gh auth git-credential` for pushes touching `.github/workflows/`).
 
-Slimmed to maintenance on 2026-10-11: scope is hosted products at roughly 1% or greater share, and self-hosted runtimes plus open-model access are frozen in the archive. Owner decisions not yet executed: add Meta AI (DeepSeek's hosted chat is not added), and resume Monday/Thursday scheduled verification with the full cascade before any weekly campaigns; FRESHNESS_* spend bounds are not yet set. The year-end continue-or-retire review still stands. See `INTENT.md` "Status and review". Scheduled verification (Mon/Thu) now ends as `blocked_unapproved` unless paid runs are approved, so freshness depends on reviewed updates.
+## Current state (as of 2026-12-14)
 
-Per `design/ROADMAP.md`: the original five-phase roadmap is complete (ontology-backed data model, dual-view site, JSON API, 125 SEO bridge pages, MCP read layer, verification cascade). Repo is active — commits land almost daily via automated dashboard rebuilds and Checked/Verified date updates, plus occasional feature work (e.g. cascade signal-suppression fix).
+Frozen reference since 2026-11-20 (owner decision; see `INTENT.md` and `design/FREEZE.md`). The freeze notice is live on every page, API envelope, `agents.json`, `llms.txt` and MCP result. The home page carries the project record: the legacy video plays position 4 of the "for the record" playlist `PLD3ZryqTzRWY` (fallback `L0gR4ND9-9M`), with transcript, why it ended and a facts card; values live in `scripts/record.js`. Final release v4.2.0 (2026-12-14). GitHub is not archived; archiving is Sam's later call, and an archived repo can't take a deploy.
 
-Outstanding / open work (see `design/ROADMAP.md` for full detail):
-- **Tool Check** (deferred) — interactive "can this AI do X?" experience; prerequisites met but not yet built.
-- **Category field cleanup** — legacy `Category` taxonomy on implementation records needs reduction/retirement in favor of capability-first filtering.
-- **Evidence consolidation** — evidence currently split between inline platform markdown and `data/evidence/index.json`; goal is fully ontology-native evidence.
-- **Structured data validation** — no build-time validation of the JSON-LD on the 125 bridge pages yet.
-- **Bridge page measurement** — SEO bridge pages live but not yet validated against Search Console data.
-- **Page optimizations** — Lighthouse scores are 90+; room for near-perfect scores.
+Work here is preservation only: no factual refresh, paid verification, distribution or new scope. A correction is the exception, and only with Sam's approval: change the one row, add a `[Correction]` changelog entry, leave Verified/Checked dates alone (precedent: ChatGPT Deep Research API row, PR 660). Issue #646 (26 stale features) was closed as a dated finding; staleness shows at each claim on the site.
+
+The roadmap items once listed here (Tool Check, Category cleanup, evidence consolidation, bridge-page measurement, page optimizations) are held by the freeze; `design/ROADMAP.md` keeps them as history, not a mandate.
