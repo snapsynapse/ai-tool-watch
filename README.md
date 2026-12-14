@@ -4,6 +4,10 @@
 
 Frozen reference since 2026-11-20. Updates and scheduled verification have stopped. The website, JSON API and local MCP remain available as dated references. Claims retain their original verification dates and may be outdated. Build timestamps do not indicate source verification. See [freeze operations](design/FREEZE.md).
 
+[![AI Tool Watch: for the record. Play the project record video on aitool.watch](https://aitool.watch/imgs/legacy-poster.jpg)](https://aitool.watch/#record-video)
+
+*AI Tool Watch: for the record*, the project record video, plays on [aitool.watch](https://aitool.watch/#record-video), with a [transcript](https://aitool.watch/#transcript).
+
 **Plain-English reference for AI capabilities, plans, constraints, and implementations — for humans and agents.**
 
 ![AI Tool Watch](imgs/og.png)
