@@ -1,6 +1,18 @@
 # AI Tool Watch intent
 
 Project status: Inactive (repostatus.org), as of 2026-12-10.
+
+Confirmed 2026-12-14 by Sam: Inactive is still accurate, because a claim shown wrong by a primary source can still get a single-row correction. The project is working toward Unsupported.
+
+### Moving to Unsupported
+When Sam calls it, in one change unless noted:
+- Change the README badge and the `Project status:` line above together (Repo Standards).
+- Remove the correction rule from CLAUDE.md ("Current state") and this file, and delete `.github/ISSUE_TEMPLATE/wrong_claim.md`.
+- Drop the "Contact: GitHub Issues" line from `generateLlmsTxt()` in `scripts/build.js`, run `node scripts/prepare-publication.js`, and deploy manually.
+- Turn off Issues in the GitHub settings (Sam, UI).
+- Archive the repository last (Sam, UI): an archived repo cannot take a deploy.
+
+`tests/frozen-reference.test.js` keeps the frozen state honest either way: no Verified or Checked date after 2026-11-20, only `[Correction]` changelog entries after it, no contribution or sponsorship invitations on any generated page, and a home page record that matches `scripts/record.js`.
 ## Frozen reference, 2026-11-20
 Sam selected freeze first, retaining the website, JSON API and local read-only MCP as dated references. This supersedes the maintenance, scheduled-verification activation, distribution and year-end continuation plans below. The GitHub repository remains unarchived; archiving is a separate later decision.
 Updates and scheduled verification stop. Preserve all source records, evidence, Verified and Checked dates, and the earlier 2026-10-11 archive. Freeze is not a claim that the data was verified on November 20. Build timestamps describe artifact generation only. Show the frozen status across human and machine surfaces.
@@ -72,7 +84,9 @@ AI Tool Watch is a Snap Synapse reference, not a PAICE standard. On 2026-09-22 t
 ## Exceptions to Repo Standards
 - GitHub Pages publishes through a GitHub Actions workflow that uploads the verified publication artifact, not branch-folder publishing from `main` `/docs`. Reason: the publication manifest verifies the exact artifact before deploy. Root files, including this document, are not served on the site but are public on GitHub because the repository is public.
 - Session handoffs stay local under the gitignored `handoffs/` directory, per the portfolio baseline. Durable decisions from them are migrated here.
+- `agents.json` is served only (`https://aitool.watch/agents.json`), with no repo-root copy. Not an exception: Repo Standards v0.11 (2026-12-11) classes it as HTTP-discovery. Recorded 2026-12-14 from the 2026-12-10 standards follow-up.
 ## Changelog
+- 2026-12-14: Confirm Inactive while working toward Unsupported, with the steps for that move. Record `agents.json` as conforming. PR 666 removed the last contribution and sponsorship invitations and added the frozen-state checks.
 - 2026-12-14: Record delivery of the freeze, the project record video, the final rollup and the v4.2.0 release; the correction rule for a frozen reference; and release identity (tags are the version; package metadata aligned to 4.2.0).
 - 2026-10-24: Reconcile delivered maintenance work and the still-missing scheduled-approval variable; preserve the publication hold, record the curated-sitemap rule, and route remaining work to the maintenance queue. The October 3 comparison is completed historical evidence, not a current market survey.
 - 2026-10-11: Restore scheduled verification. Record spend bounds ($20 per run, $0.20 per call, 40 features per scheduled run) with their arithmetic, the decision not to port every-ai-law's cascade core, and the workflow retirements. Fix blocked scheduled runs that rebuilt and pushed `docs/` and broke the next scheduled build.
