@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "source_revision": "c0d94a70e24fddb20a81bc4f7b8cf3945af5a9b3",
-  "reviewed_input_sha256": "174ef9af53e7f5a335dfc8c8ba794863450066817a22f8c9583663d0142bdea0",
-  "artifact_sha256": "33c2de2ceafa50ac0610568313de3a968762cb575c9675a298b0f08aeb04d1f9",
+  "source_revision": "ce0670b58126cea3a7b64b9cf58dc72ab53c9d3d",
+  "reviewed_input_sha256": "2a7682875c8de92bc996e8a6bf31c42ace9784171e4ac24f08bc8f5e899c7cb1",
+  "artifact_sha256": "7b6fd9395ff7cd2a8b588596ce8a9f0c56bef643e1ede8e4e7c4940778c4d0b8",
   "files": [
     {
       "path": ".nojekyll",
@@ -22,51 +22,51 @@
     },
     {
       "path": "agents.json",
-      "sha256": "0c147b78b37ba8b9d3587ec28fd013be64a0fe44903d7d8007128cfa663d2135"
+      "sha256": "a1e9b97823e2bc2e1fdd1477905ef17ed3baca93bd63622191c6927b7e1c6d9b"
     },
     {
       "path": "api/v1/archive.json",
-      "sha256": "76907141fd5ceb6364bb02d7040198ac468aaba41b15876bd86ca94e739dd280"
+      "sha256": "bbdc11f3f4ea904ed9a7ff8cee0a3611302c559fe8e82d38bb6158120241e8b1"
     },
     {
       "path": "api/v1/capabilities.json",
-      "sha256": "dcd7c144e59a675c9752b5b645ac9557e96e4acbc21c428ec09622d4e5653a7f"
+      "sha256": "3dbb7bc986a28db086dd136df947f10e28cd68d2897ed1dd6b897826c229655a"
     },
     {
       "path": "api/v1/capability-matrix.json",
-      "sha256": "67cee6578716da1685ce39b9ce8db79e4d8cf9eb6a82c655fece83f7cc7b9bfa"
+      "sha256": "dc4cad2c4df215b8fa3d3347683ea8bbe02c9b6e3c3a4b4e68be30a5c6acc1bd"
     },
     {
       "path": "api/v1/evidence.json",
-      "sha256": "566725a4d8379214ebe56738066c69d808429c7de27a83275ac2f35427390a91"
+      "sha256": "e59244096ad6155bb8f1a3314b733b1352552b855298a6155a2e7ef7ae0f4046"
     },
     {
       "path": "api/v1/implementations.json",
-      "sha256": "63ed47cbb5a3268000317a2eae2e249846a48f9d5769a186f3874c19e8ba1831"
+      "sha256": "71cc499ab0444d0f795e0916a23f48e4c18168d946b2fe7c09a6c9df05de9a5c"
     },
     {
       "path": "api/v1/index.json",
-      "sha256": "7bd3dea5b807d183b77bd7d6d20d36e2e1cd946e7073a6d066760fd81450bb92"
+      "sha256": "07967f096b56f9d478666bd343cf9346b9fe25f7191c909a478849ba0903d42a"
     },
     {
       "path": "api/v1/model-access.json",
-      "sha256": "0687724e1ac4c8075ebe8fba1d75ae35c04a8549062262ea53b0a634cf306993"
+      "sha256": "cf55f3cd88f084fc5a4e584165d28a887886ae52b4f4164c3cfc10fb5d3172ed"
     },
     {
       "path": "api/v1/plan-entitlements.json",
-      "sha256": "aeff4bc9da70a195e039e98093f34245a688958b8e9c603406950eb97fd7b481"
+      "sha256": "e86694f3a52e85ff2843dbb936ff340887912a88db121d951961bbab7900142c"
     },
     {
       "path": "api/v1/product-comparisons.json",
-      "sha256": "7053750efa53553738b916421e152f46128414aedacb94f6564bc3b5d0a61c4d"
+      "sha256": "e59ad9c21cb107e5c925ea8e4ba14e3c5336938cb2140e8bba9044748dac29e1"
     },
     {
       "path": "api/v1/products.json",
-      "sha256": "4aecbbdafde4ea46f567e85bd05c3d5317689b9f816f24d526af2ce1c5c2356e"
+      "sha256": "8a0680edcfe965122303dfcac1f2154f7ff2f91d6dfcaa446e42242104a8c708"
     },
     {
       "path": "api/v1/providers.json",
-      "sha256": "c6d777250c90643bf0f875a455a1a39a759cdd175c2b82d09d9ca2d69ebd5b11"
+      "sha256": "a5c7cbd276f497d8661491d715d448a3818cabadf537d9ac3dc297bd7fab3457"
     },
     {
       "path": "api/v1/USAGE.md",
@@ -86,7 +86,7 @@
     },
     {
       "path": "assets/data.json",
-      "sha256": "c3e152b9202920b85ffce23066b9e4a67d7898aadb08bca3c9a20315ff54ce14"
+      "sha256": "e9f727d2e685354a2206d6ab2f25de9ed44f19849d655015d99bb03cb5ef34eb"
     },
     {
       "path": "assets/export.js",
@@ -810,15 +810,15 @@
     },
     {
       "path": "index.html",
-      "sha256": "96de2d7b2092a9b54dd5290fcc01c4ffed7be347bd7bf8b4f9473155d35e2f4f"
+      "sha256": "2f3136ec717ee91154544686b0990f5e970fbcd8da0629859088f53fa9701bb5"
     },
     {
       "path": "index.xml",
-      "sha256": "c83919c7478bc687a0ed4894be8471bff9c0847d5816890e41876ee7b0187871"
+      "sha256": "93df172d25d1a59205ed783e78dc95a1b8dd6370a3a6dd343bef0304bd27357f"
     },
     {
       "path": "llms.txt",
-      "sha256": "a035fe981e3ed3b96a6ddbe03fc6d633e3582ac05a36373f0684365cd7cfce72"
+      "sha256": "e88874854c2e5af0069b6bb12a0e63fad0457a95c1426dba052e25ecb2cbcc78"
     },
     {
       "path": "pattern.html",

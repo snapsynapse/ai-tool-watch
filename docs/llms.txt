@@ -8,7 +8,7 @@ Frozen reference since 2026-11-20. Updates and scheduled verification have stopp
 
 Status: Frozen, 2026-11-20. The tool market changed too much in 2026. Always-on agents arrived, like Grok Bots and OpenAI's Dots, and they didn't fit in a table of features. And pricing got complex enough that a reference like this one became less useful.
 Record video: https://aitool.watch/#record-video, number 4 in the "for the record" series playlist, https://youtube.com/playlist?list=PLD3ZryqTzRWY
-Last tagged release: v4.1.0 (2026-04-03); data and site updates continued untagged until the freeze. Code: https://github.com/snapsynapse/ai-tool-watch
+Final release: v4.2.0 (2026-12-14), the frozen-reference rollup; earlier releases ran from v1.0.0 to v4.1.0, February to April 2026. Code: https://github.com/snapsynapse/ai-tool-watch
 
 Preserved by Snap Synapse. Every claim retains its primary source and original last-verified date.
 

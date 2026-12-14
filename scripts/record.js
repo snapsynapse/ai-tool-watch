@@ -25,9 +25,9 @@ module.exports = Object.freeze({
         'In the end, this was a case of solving our own problem, then open sourcing the solution until it was no longer needed.'
     ],
     origin: 'Started in January 2026 as a teaching tool and student reference for the workshops Snap Synapse was teaching on applying AI. Rebuilt around capabilities in March at airef.snapsynapse.com, then a standalone tool as AI Tool Watch in April.',
-    final_release: 'v4.1.0',
-    final_release_date: '2026-04-03',
-    final_release_date_long: 'April 2026',
+    final_release: 'v4.2.0',
+    final_release_date: '2026-12-14',
+    final_release_date_long: 'December 2026',
     license: 'MIT',
     // One paragraph per chapter of the approved v8 script, words as voiced.
     transcript: [
