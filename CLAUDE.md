@@ -63,6 +63,14 @@ CI (`.github/workflows/`): `build.yml` (validates and prepares on push/PR to mai
 
 Deploying: `env -u GH_TOKEN gh workflow run "Build and Deploy" --ref main`, then compare the live `publication-manifest.json` with the run's `reviewed-publication` artifact. The env `GH_TOKEN` lacks `workflow` scope; use the keyring login (`env -u GH_TOKEN`, and credential helper `!env -u GH_TOKEN gh auth git-credential` for pushes touching `.github/workflows/`).
 
+## Rules harvested from agent memory (2026-11-13)
+
+One line each, checked against this repo before promotion and re-checked 2026-12-14. Source: Claude auto memory for this repo. Log: LocalBrain `0_Across/Agent Memory Harvest Log 2026-11.md`.
+
+- Verified and Checked rows repeat verbatim across features in `data/platforms/*.md`. Anchor a date edit by line number or a feature-unique row, then grep again. Evidence: `grep -c "^| Verified" data/platforms/*.md`.
+- `scripts/validate-ontology.js` imports `checkEvidence()` from `scripts/sync-evidence.js`. A validator imports its writer's derivation and never restates it. Evidence: `scripts/validate-ontology.js:5`.
+- `tests/availability-contract.test.js` pins live record values (the gemini-deep-research Free plan limits). After a data edit that changes them, update the expectation, not the data. Evidence: lines 22 to 29 of that test.
+
 ## Current state (as of 2026-12-14)
 
 Frozen reference since 2026-11-20 (owner decision; see `INTENT.md` and `design/FREEZE.md`). The freeze notice is live on every page, API envelope, `agents.json`, `llms.txt` and MCP result. The home page carries the project record: the legacy video plays position 4 of the "for the record" playlist `PLD3ZryqTzRWY` (fallback `L0gR4ND9-9M`), with transcript, why it ended and a facts card; values live in `scripts/record.js`. Final release v4.2.0 (2026-12-14). GitHub is not archived; archiving is Sam's later call, and an archived repo can't take a deploy.
