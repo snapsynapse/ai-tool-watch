@@ -22,9 +22,24 @@ test('PostHog uses the shared public key with cookieless privacy controls', () =
     assert.match(build, /location\.hostname !== 'aitool\.watch'/);
     assert.match(build, /api_host: 'https:\/\/us\.i\.posthog\.com'/);
     assert.match(build, /person_profiles: 'identified_only'/);
-    assert.match(build, /persistence: 'memory'/);
-    assert.match(build, /maskAllInputs: true/);
-    assert.match(build, /maskTextSelector: '\*'/);
+    assert.match(build, /cookieless_mode: 'always'/);
+    assert.match(build, /autocapture: false/);
+    assert.match(build, /disable_session_recording: true/);
+    assert.doesNotMatch(build, /session_recording: \{/);
+    assert.doesNotMatch(build, /persistence: '/);
+});
+
+test('PostHog named events carry only fixed slugs or domains', () => {
+    const build = fs.readFileSync(path.join(ROOT, 'scripts', 'build.js'), 'utf8');
+    const captures = [...build.matchAll(/posthog\.capture\('([a-z_]+)', \{ ([a-z_]+): /g)]
+        .map(m => `${m[1]}:${m[2]}`).sort();
+    assert.deepEqual(captures, [
+        'api_or_mcp_doc_viewed:doc_kind',
+        'filter_applied:filter_kind',
+        'source_link_clicked:destination_domain',
+        'talking_point_copied:implementation_id'
+    ]);
+    assert.doesNotMatch(build, /posthog\.capture\([^)]*(textContent|innerText|\.value)/);
 });
 
 test('every generated HTML page carries the same hostname-guarded analytics', () => {
@@ -35,7 +50,8 @@ test('every generated HTML page carries the same hostname-guarded analytics', ()
         const label = path.relative(ROOT, file);
         assert.match(html, /PostHog product analytics: cookieless/, label);
         assert.match(html, /location\.hostname !== 'aitool\.watch'/, label);
-        assert.match(html, /persistence: 'memory'/, label);
+        assert.match(html, /cookieless_mode: 'always'/, label);
+        assert.doesNotMatch(html, /autocapture: true|maskTextSelector/, label);
         assert.doesNotMatch(html, /No trackers here/i, label);
     }
 });

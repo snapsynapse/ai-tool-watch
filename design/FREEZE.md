@@ -4,7 +4,7 @@ Scope: AI Tool Watch only. Owner decision: 2026-11-20, America/Denver. INTENT.md
 - Freeze first; keep GitHub unarchived. Keep https://aitool.watch/, its static JSON API and the local stdio MCP server available as dated references.
 - Stop updates, paid verification, scheduled link checking and automatic publication. Preserve per-record dates, evidence, archived records and curated discovery URLs. The freeze date is not a source-verification date.
 - Retain offline/manual validation, pull-request and push validation, and explicit manual deployment from main. No npm or MCP Registry publication is selected or established.
-- Preserve the existing analytics and parser worktrees. Do not merge analytics changes or remove retained provider receipts.
+- Preserve retained provider receipts. The parser worktree was removed 2026-12-14 (merged, clean). The analytics worktree changes shipped 2026-12-14 at Sam's direction: cookieless PostHog, autocapture and session replay off, four named events with fixed-slug properties (design/MEASUREMENT.md).
 ## Remote controls applied
 On November 20, Verify Features and Check Links were disabled through the GitHub workflow control and read back as disabled_manually. No queued or in-progress runs were returned. FRESHNESS_SCHEDULED_VERIFICATION remains disabled; spend/capacity variables were not changed. Build and Deploy remains active to preserve deployment capability.
 Disabling a workflow also blocks manual dispatch. Local/manual validation remains available. After the schedule-free workflow definitions are delivered, Check Links can be re-enabled for manual checking only. Keep Verify Features disabled: dispatch can incur charges and write review state or dates, even though routine verification is frozen. Do not enable its paid manual path without separate owner authorization.
@@ -26,7 +26,7 @@ After separately authorized delivery, confirm the default branch has the schedul
 - Issue #657, broken links: remains open as an unresolved dated finding. No repair or closure is selected.
 - Retained review-state mismatches, source audit, credibility work, distribution, discovery expansion, TypeSafe, new products, taxonomy and packaging remain held. The historical maintenance queue retains evidence and locators; it is not an implementation mandate.
 - The existing review follow-up was recorded paused by the prior handoff; this session does not resume it or create another scheduler.
-- Preserve the analytics worktree changes in README.md, SECURITY.md, scripts/build.js, tests/posthog.test.js and design/MEASUREMENT.md. Local-only b9477a5 (three agent rules harvested from memory) was re-checked and applied to CLAUDE.md on 2026-12-14; its branch cc/memory-harvest-2026-11 was then deleted.
+- The analytics worktree changes in README.md, SECURITY.md, scripts/build.js, tests/posthog.test.js and design/MEASUREMENT.md shipped 2026-12-14. Local-only b9477a5 (three agent rules harvested from memory) was re-checked and applied to CLAUDE.md on 2026-12-14; its branch cc/memory-harvest-2026-11 was then deleted.
 ## Temporary handoff disposition
 Both local handoffs were read and reconciled. Their unique current direction is in INTENT.md and this record; detailed activation evidence remains in SCHEDULED_VERIFICATION_ACTIVATION.md and MAINTENANCE.md. The destinations were read back and validated, and the two main-checkout handoffs were removed. Leave the parser worktree's duplicate untouched because that worktree belongs to a separate session.
 

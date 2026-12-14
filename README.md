@@ -106,7 +106,7 @@ See also: [skill-a11y-audit](https://github.com/snapsynapse/skill-a11y-audit), a
 
 ## Analytics and privacy
 
-Production pages use PostHog for cookieless site-use measurement in the shared Snap Synapse analytics project. Events are accepted only from `aitool.watch`; persistence is memory-only, person profiles require explicit identification, and session replay masks all page text and form inputs. The static site has no accounts or server-side user store. Direct JSON API reads and local MCP use are not measured by PostHog.
+Production pages use PostHog for cookieless site-use measurement in the shared Snap Synapse analytics project. Events are accepted only from `aitool.watch`. PostHog runs in cookieless mode: no cookies or browser storage, with daily unique visitors counted by a server-side hash that rotates daily. Autocapture and session replay are off. Besides page views and page leaves, the site sends four named events whose properties are fixed slugs or domains, never page text: `talking_point_copied` (implementation id), `filter_applied` (filter kind), `source_link_clicked` (destination domain), and `api_or_mcp_doc_viewed` (document kind). The static site has no accounts or server-side user store. Direct JSON API reads and local MCP use are not measured by PostHog.
 
 See [SECURITY.md](SECURITY.md) for the exact client-side configuration and data boundary.
 

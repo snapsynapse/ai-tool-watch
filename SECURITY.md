@@ -31,7 +31,7 @@ The site includes JavaScript for search, filtering, comparison, export, and Post
 - Do not use `eval()`, `innerHTML` with user input, or dynamic script loading
 - Use `document.createTextNode()` for all user-visible text insertion (XSS prevention)
 
-The PostHog loader is the sole dynamic third-party script. It sends page-view, page-leave, interaction, client-error, and masked session-replay events to `https://us.i.posthog.com/`. It uses memory-only persistence, creates no analytics cookies or local-storage identifiers, creates person profiles only after explicit identification, and masks all page text and form inputs in replay.
+The PostHog loader is the sole dynamic third-party script. It sends page-view, page-leave, client-error, and four named interaction events to `https://us.i.posthog.com/`: `talking_point_copied` (implementation id), `filter_applied` (filter kind), `source_link_clicked` (destination domain), and `api_or_mcp_doc_viewed` (document kind). Event properties are fixed slugs or domains, never page text or filter values. It runs with `cookieless_mode: 'always'`, so it sets no cookies and uses no local or session storage; PostHog counts daily unique visitors with a server-side hash that rotates daily. Person profiles are created only after explicit identification, which the site never performs. Autocapture and session replay are disabled.
 
 ### Supply chain
 
