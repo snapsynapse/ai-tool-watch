@@ -28,6 +28,15 @@ test('frozen publication is manual and cannot follow verifier completion', () =>
     assert.match(pagesDeploy, /if: github\.event_name == 'workflow_dispatch' && github\.ref == 'refs\/heads\/main'/);
 });
 
+test('deployment waits, bounded, until the Pages artifact is listed', () => {
+    const wait = pagesDeploy.indexOf('name: Wait for the Pages artifact to be listed');
+    assert.ok(wait > pagesDeploy.indexOf('actions/upload-pages-artifact'), 'wait follows the Pages upload');
+    assert.ok(wait < pagesDeploy.indexOf('actions/deploy-pages'), 'wait precedes the deployment');
+    assert.match(pagesDeploy, /artifacts\?name=github-pages/);
+    assert.match(pagesDeploy, /for i in \$\(seq 1 \d+\)/);
+    assert.match(pagesDeploy, /actions: read/);
+});
+
 test('frozen preparation is read-only and never commits its rebuild', () => {
     const prepare = build.slice(build.indexOf('  prepare-publication:\n'), build.indexOf('  deploy:\n'));
     assert.match(build, /^permissions:\n\s+contents: read/m);

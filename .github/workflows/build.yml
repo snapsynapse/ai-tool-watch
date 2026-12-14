@@ -90,6 +90,7 @@ jobs:
 
     permissions:
       contents: read
+      actions: read
       pages: write
       id-token: write
 
@@ -130,6 +131,22 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: publication
+
+      # deploy-pages looks the artifact up by name right after upload, and the
+      # artifact list can lag behind it ("No artifacts named github-pages"). Three
+      # of six manual deploys on 2026-12-14 failed that way. Wait, bounded, until
+      # this run lists the artifact.
+      - name: Wait for the Pages artifact to be listed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 18); do
+            count=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?name=github-pages" --jq '.total_count')
+            if [ "${count:-0}" -ge 1 ]; then echo "github-pages artifact listed after $(( (i - 1) * 5 ))s"; exit 0; fi
+            sleep 5
+          done
+          echo "::error::github-pages artifact not listed after 90s"
+          exit 1
 
       - name: Deploy to GitHub Pages
         id: deployment
