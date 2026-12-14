@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const REFERENCE_STATUS = require('./reference-status');
+const RECORD = require('./record');
 
 // Paths
 const ROOT_DIR = path.join(__dirname, '..');
@@ -1195,15 +1196,12 @@ function renderSharedFooter() {
     return `<footer>
             <p>
                 Frozen reference preserved by <a href="https://github.com/snapsynapse">Snap Synapse</a>. Updates have stopped.
-                <a href="${REPO_ISSUES_URL}">Open an issue</a> or
-                <a href="${REPO_PULLS_URL}">submit a PR</a>.
+                <a href="${SITE_URL}#record-video">Record video</a> &middot; <a href="${REPO_URL}">Code on GitHub</a>
             </p>
             <p style="margin-top: 8px;">
                 &copy; 2026 <a href="https://snapsynapse.com/">Snap Synapse LLC</a> | via <a href="https://docs.anthropic.com/en/docs/claude-code/overview">Claude Code</a> | 🤓+🤖
             </p>
             <p style="margin-top: 12px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px;">
-                <a href="${REPO_URL}" class="footer-social" title="Star on GitHub">⭐ Star</a>
-                <a href="https://paice.substack.com/" class="footer-social" title="Subscribe on Substack"><img src="https://substack.com/favicon.ico" alt="" width="14" height="14" style="vertical-align: middle; margin-right: 4px;">Substack</a>
                 <a href="https://linkedin.com/in/samrogers/" class="footer-social" title="Connect on LinkedIn"><img src="https://linkedin.com/favicon.ico" alt="" width="14" height="14" style="vertical-align: middle; margin-right: 4px;">LinkedIn</a>
                 <a href="https://everyailaw.com/" class="footer-social" title="Every AI Law">Every AI Law</a>
                 <a href="${SITE_URL}archive.html" class="footer-social" title="Self-hosted runtimes and open-model access, frozen ${ARCHIVE_FREEZE_DATE}">Archive</a>
@@ -1959,6 +1957,177 @@ function generateHTML(platforms, ontologyData) {
 </html>`;
 }
 
+/**
+ * Project record on the home page: the legacy video (series playlist position, with the
+ * shipped cut as fallback), its transcript, why it ended, and a facts card.
+ * Blocks follow the retired-page skill's references/retired-blocks.html.
+ */
+function renderRecordHead() {
+    const videoLd = {
+        '@context': 'https://schema.org',
+        '@type': 'VideoObject',
+        '@id': `${SITE_URL}#record-video`,
+        name: RECORD.video_title,
+        description: RECORD.video_description,
+        thumbnailUrl: `${SITE_URL}imgs/legacy-poster.jpg`,
+        uploadDate: `${RECORD.video_upload_date}T00:00:00-07:00`,
+        duration: RECORD.video_duration,
+        embedUrl: `https://www.youtube-nocookie.com/embed/videoseries?list=${RECORD.playlist_id}&index=${RECORD.playlist_position}`,
+        url: `https://youtube.com/playlist?list=${RECORD.playlist_id}`,
+        inLanguage: 'en',
+        isPartOf: { '@id': `${SITE_URL}#webpage` }
+    };
+    return `<script type="application/ld+json">
+    ${JSON.stringify(videoLd, null, 2).replace(/\n/g, '\n    ')}
+    </script>
+    <style>
+      .status-chip { display: inline-block; border: 1px solid currentColor; border-radius: 999px; padding: 0 0.6rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text); }
+      .record-top { padding: 1.5rem 0 0; }
+      .record-video { position: relative; display: block; max-width: 860px; margin: 0 auto 1rem; aspect-ratio: 16 / 9; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #000; }
+      .record-video img, .record-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+      .record-video .play { position: absolute; inset: 0; margin: auto; width: 84px; height: 84px; border-radius: 50%; background: rgba(0, 0, 0, 0.72); border: 2px solid #fff; display: flex; align-items: center; justify-content: center; }
+      .record-video .play svg { margin-left: 6px; }
+      .record-video:hover .play { background: #0f3460; }
+      .record-video:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+      .record-caption { max-width: 860px; margin: 0 auto 1.5rem; font-size: 0.9rem; color: var(--text-secondary); text-align: center; }
+      .transcript { max-width: 860px; margin: 0 auto 2rem; border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem 1rem; }
+      .transcript summary { cursor: pointer; font-weight: 600; color: var(--text); }
+      .transcript p { margin-top: 0.75rem; color: var(--text-secondary); }
+      .record { max-width: 860px; margin: 0 auto 2.5rem; }
+      .record h2 { color: var(--text-heading); margin-bottom: 0.75rem; }
+      .record h3 { color: var(--text-heading); margin: 1rem 0 0.5rem; }
+      .record p { color: var(--text); margin-bottom: 0.75rem; }
+      .facts { margin: 1.5rem 0 0; display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.5rem; border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem 1.5rem; color: var(--text); }
+      .facts dt { color: var(--text-secondary); }
+      .facts dd { margin: 0; }
+      .facts a, .record-caption a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+      @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 0.15rem 0; } .facts dd { margin-bottom: 0.6rem; } }
+    </style>`;
+}
+
+function renderRecordTop() {
+    const list = `https://youtube.com/playlist?list=${RECORD.playlist_id}`;
+    return `<section class="record-top" aria-label="Project record video">
+            <!-- Plays position ${RECORD.playlist_position} of the series playlist; a re-cut is swapped on YouTube and this page never changes.
+                 data-video-id is the cut the page shipped with, the fallback when YouTube's player script does not load. -->
+            <a class="record-video" id="record-video"
+               href="${list}"
+               data-playlist-id="${RECORD.playlist_id}"
+               data-playlist-index="${RECORD.playlist_position}"
+               data-video-id="${RECORD.youtube_id}"
+               data-video-title="${escapeHTML(RECORD.video_title)}"
+               aria-label="Play video: ${escapeHTML(RECORD.video_title)} (${RECORD.video_length_spoken})">
+                <img src="imgs/legacy-poster.jpg" width="1280" height="720" alt="" loading="lazy">
+                <span class="play" aria-hidden="true">
+                    <svg width="30" height="34" viewBox="0 0 30 34" fill="#fff" focusable="false"><path d="M0 0l30 17L0 34z"/></svg>
+                </span>
+            </a>
+            <p class="record-caption">${RECORD.video_length} &middot; recorded <time datetime="${RECORD.capture_date}">${RECORD.capture_date_long}</time> &middot; <a href="${list}" target="_blank" rel="noopener">Watch on YouTube</a> (number ${RECORD.playlist_position} in the series) &middot; <a href="#transcript">Transcript</a></p>
+            <details class="transcript" id="transcript">
+                <summary>Transcript</summary>
+                ${RECORD.transcript.map(p => `<p>${escapeHTML(p)}</p>`).join('\n                ')}
+            </details>
+        </section>`;
+}
+
+function renderRecordSection() {
+    return `<section class="record" id="record" aria-labelledby="record-heading">
+            <h2 id="record-heading"><span class="status-chip">${RECORD.status_word}</span> The record</h2>
+            <h3>Why it ended</h3>
+            ${RECORD.reason.map(p => `<p>${escapeHTML(p)}</p>`).join('\n            ')}
+            <dl class="facts">
+                <dt>Status</dt><dd>${RECORD.status_word} reference since <time datetime="${RECORD.frozen_on.slice(0, 7)}">${RECORD.frozen_on_long}</time>. Every claim keeps its original verification date.</dd>
+                <dt>Origin</dt><dd>${escapeHTML(RECORD.origin)}</dd>
+                <dt>Releases</dt><dd>Last tagged release <a href="${REPO_URL}/releases/tag/${RECORD.final_release}" target="_blank" rel="noopener">${RECORD.final_release}</a>, <time datetime="${RECORD.final_release_date.slice(0, 7)}">${RECORD.final_release_date_long}</time>. Data and site updates continued untagged until the freeze.</dd>
+                <dt>License</dt><dd>${RECORD.license}</dd>
+                <dt>Code</dt><dd><a href="${REPO_URL}" target="_blank" rel="noopener">${REPO_URL.replace(/^https:\/\//, '')}</a></dd>
+            </dl>
+        </section>`;
+}
+
+function renderRecordScript() {
+    return `<script>
+    // Record video. Plays position N of the series playlist (counted from 1, as YouTube's
+    // playlist page numbers it), so a re-cut is swapped on YouTube without changing this page.
+    // Falls back to data-video-id, the cut this page shipped with.
+    (function () {
+      var link = document.getElementById('record-video');
+      if (!link) return;
+      var transcript = document.getElementById('transcript');
+      document.querySelectorAll('a[href="#transcript"]').forEach(function (a) {
+        a.addEventListener('click', function () { if (transcript) transcript.open = true; });
+      });
+      var title = link.dataset.videoTitle;
+      function singleFrame() {
+        var frame = document.createElement('iframe');
+        frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(link.dataset.videoId) + '?autoplay=1&rel=0';
+        frame.title = title;
+        frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        frame.allowFullscreen = true;
+        frame.referrerPolicy = 'strict-origin-when-cross-origin';
+        return frame;
+      }
+      link.addEventListener('click', function (event) {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+        event.preventDefault();
+        var holder = document.createElement('div');
+        holder.className = 'record-video';
+        link.replaceWith(holder);
+        var list = link.dataset.playlistId;
+        var at = parseInt(link.dataset.playlistIndex, 10) - 1;
+        var done = false;
+        var left = false;
+        function fallback() {
+          if (done) return;
+          done = true;
+          var frame = singleFrame();
+          holder.replaceChildren(frame);
+          frame.focus();
+        }
+        if (!list || !(at >= 0)) return fallback();
+        var target = document.createElement('div');
+        holder.appendChild(target);
+        var timer = setTimeout(fallback, 8000);
+        window.onYouTubeIframeAPIReady = function () {
+          if (done) return;
+          done = true;
+          clearTimeout(timer);
+          new YT.Player(target, {
+            host: 'https://www.youtube-nocookie.com',
+            width: '100%',
+            height: '100%',
+            playerVars: { rel: 0 },
+            events: {
+              onReady: function (e) {
+                var frame = e.target.getIframe();
+                frame.title = title;
+                e.target.loadPlaylist({ list: list, listType: 'playlist', index: at });
+                frame.focus();
+              },
+              onStateChange: function (e) {
+                // YouTube's script resets the frame title; keep this page's.
+                var p = e.target;
+                p.getIframe().title = title;
+                // Play this project's video only. When the playlist moves on, cue this one again.
+                if (left) return;
+                if (e.data === YT.PlayerState.ENDED || (e.data === YT.PlayerState.PLAYING && p.getPlaylistIndex() !== at)) {
+                  left = true;
+                  var ids = p.getPlaylist();
+                  if (ids && ids[at]) p.cueVideoById(ids[at]); else p.stopVideo();
+                }
+              }
+            }
+          });
+        };
+        var api = document.createElement('script');
+        api.src = 'https://www.youtube.com/iframe_api';
+        api.onerror = function () { clearTimeout(timer); fallback(); };
+        document.head.appendChild(api);
+      });
+    })();
+    </script>`;
+}
+
 function generateCapabilitiesHTML(ontologyData) {
     const now = new Date().toISOString().split('T')[0];
     const groupLabels = {
@@ -2057,12 +2226,13 @@ function generateCapabilitiesHTML(ontologyData) {
     const totalImpls = ontologyData.implementations.filter(item => item.capabilities.length > 0).length;
 
     return `<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-project-status="retired">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Tool Watch</title>
-    <meta name="description" content="A maintained reference for AI capability availability across plans, platforms, and access tiers. Compare ChatGPT, Claude, Gemini, Copilot, and more.">
+    <meta name="project-status" content="retired">
+    <title>AI Tool Watch (Frozen reference)</title>
+    <meta name="description" content="Frozen reference since November 2026: what ChatGPT, Claude, Gemini, Copilot and more could do, on which plans and platforms, with a date on every claim.">
     <meta name="theme-color" content="#1a1a2e">
     <link rel="canonical" href="${SITE_URL}">
 
@@ -2073,14 +2243,14 @@ function generateCapabilitiesHTML(ontologyData) {
     <link rel="alternate" type="application/rss+xml" title="${DASHBOARD_TITLE}" href="${SITE_URL}index.xml">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="AI Tool Watch">
-    <meta property="og:description" content="A maintained reference for AI capability availability across plans, platforms, and access tiers.">
+    <meta property="og:title" content="AI Tool Watch (Frozen reference)">
+    <meta property="og:description" content="Frozen reference since November 2026: AI capability availability across plans, platforms and access tiers, with a date on every claim.">
     <meta property="og:image" content="${SITE_URL}imgs/og.png">
     <meta property="og:url" content="${SITE_URL}">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AI Tool Watch">
-    <meta name="twitter:description" content="A maintained reference for AI capability availability across plans, platforms, and access tiers.">
+    <meta name="twitter:title" content="AI Tool Watch (Frozen reference)">
+    <meta name="twitter:description" content="Frozen reference since November 2026: AI capability availability across plans, platforms and access tiers, with a date on every claim.">
     <meta name="twitter:image" content="${SITE_URL}imgs/og.png">
 
     <script type="application/ld+json">
@@ -2098,7 +2268,7 @@ function generateCapabilitiesHTML(ontologyData) {
           "@id": "${SITE_URL}#website",
           "url": "${SITE_URL}",
           "name": "AI Tool Watch",
-          "description": "A maintained reference for AI capability availability across plans, platforms, and access tiers.",
+          "description": "Frozen reference since November 2026: AI capability availability across plans, platforms and access tiers, with a date on every claim.",
           "publisher": { "@id": "https://snapsynapse.com/#organization" }
         },
         {
@@ -2106,8 +2276,10 @@ function generateCapabilitiesHTML(ontologyData) {
           "@id": "${SITE_URL}#webpage",
           "url": "${SITE_URL}",
           "name": "AI Tool Watch",
-          "description": "A maintained reference for AI capability availability across plans, platforms, and access tiers. Compare ChatGPT, Claude, Gemini, Copilot, and more.",
+          "description": "Frozen reference since November 2026: what ChatGPT, Claude, Gemini, Copilot and more could do, on which plans and platforms, with a date on every claim.",
           "isPartOf": { "@id": "${SITE_URL}#website" },
+          "creativeWorkStatus": "${RECORD.status_word}",
+          "video": { "@id": "${SITE_URL}#record-video" },
           "about": {
             "@type": "Thing",
             "name": "AI product capabilities and plan availability"
@@ -2118,6 +2290,7 @@ function generateCapabilitiesHTML(ontologyData) {
     </script>
 
     <link rel="stylesheet" href="assets/styles.css">
+    ${renderRecordHead()}
     ${renderThemeInit()}
     ${renderPostHog()}
 </head>
@@ -2126,6 +2299,8 @@ function generateCapabilitiesHTML(ontologyData) {
     ${renderSiteNav('home')}
 
     <div class="container capability-page" id="main-content">
+        ${renderRecordTop()}
+
         <div class="hero-onboarding">
             <h2 class="hero-tagline">What can this AI actually do?</h2>
             <p class="hero-subtitle">A plain-English reference for AI capabilities, plans, constraints, and implementations.</p>
@@ -2144,6 +2319,8 @@ function generateCapabilitiesHTML(ontologyData) {
                 </li>
             </ol>
         </div>
+
+        ${renderRecordSection()}
 
         <!-- Discovery hub: quick links to high-value pages -->
         <nav class="discovery-hub" aria-label="Quick access to key pages">
@@ -2321,6 +2498,7 @@ function generateCapabilitiesHTML(ontologyData) {
             window.location.href = url.pathname.split('/').pop() + url.search + url.hash;
         }
     </script>
+    ${renderRecordScript()}
     <script src="assets/search.js"></script>
     ${renderThemeScript()}
 </body>
@@ -4740,6 +4918,10 @@ A plain-English reference for AI capabilities, plans, constraints, and implement
 
 ${REFERENCE_STATUS.notice}
 
+Status: ${RECORD.status_word}, ${RECORD.frozen_on}. ${RECORD.reason[0]}
+Record video: ${SITE_URL}#record-video, number ${RECORD.playlist_position} in the "for the record" series playlist, https://youtube.com/playlist?list=${RECORD.playlist_id}
+Last tagged release: ${RECORD.final_release} (${RECORD.final_release_date}); data and site updates continued untagged until the freeze. Code: ${REPO_URL}
+
 Preserved by Snap Synapse. Every claim retains its primary source and original last-verified date.
 
 ## What this site covers
@@ -5281,7 +5463,7 @@ function main() {
             if (entry.isDirectory()) labelFrozenPages(file);
             else if (entry.isFile() && entry.name.endsWith('.html')) {
                 const html = fs.readFileSync(file, 'utf8');
-                const notice = `<aside aria-label="Reference status" style="padding:1rem;background:#fff3cd;color:#302600;border-bottom:2px solid #806000;font:1rem/1.5 system-ui">${escapeHTML(REFERENCE_STATUS.notice)}</aside>`;
+                const notice = `<aside aria-label="Reference status" style="padding:1rem;background:#fff3cd;color:#302600;border-bottom:2px solid #806000;font:1rem/1.5 system-ui">${escapeHTML(REFERENCE_STATUS.notice)} <a href="${SITE_URL}#record" style="color:#302600;text-decoration:underline">Read the record and watch the video</a>.</aside>`;
                 // Shared containers reserve space for fixed navigation at each breakpoint.
                 // Keep the notice inside that offset, rather than behind the header.
                 const container = /<(?:div|main)\b[^>]*class="[^"]*\bcontainer\b[^"]*"[^>]*>/i;

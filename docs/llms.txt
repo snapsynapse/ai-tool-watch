@@ -6,6 +6,10 @@ A plain-English reference for AI capabilities, plans, constraints, and implement
 
 Frozen reference since 2026-11-20. Updates and scheduled verification have stopped. Claims retain their original verification dates and may be outdated. Build timestamps do not indicate source verification.
 
+Status: Frozen, 2026-11-20. The tool market changed too much in 2026. Always-on agents arrived, like Grok Bots and OpenAI's Dots, and they didn't fit in a table of features. And pricing got complex enough that a reference like this one became less useful.
+Record video: https://aitool.watch/#record-video, number 4 in the "for the record" series playlist, https://youtube.com/playlist?list=PLD3ZryqTzRWY
+Last tagged release: v4.1.0 (2026-04-03); data and site updates continued untagged until the freeze. Code: https://github.com/snapsynapse/ai-tool-watch
+
 Preserved by Snap Synapse. Every claim retains its primary source and original last-verified date.
 
 ## What this site covers
