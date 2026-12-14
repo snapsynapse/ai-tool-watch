@@ -1,5 +1,7 @@
 # Skills
 
+> **Retired 2026-12-14.** AI Tool Watch is a frozen reference. The skills here (capability-audit, capability-scanner, promo) are kept as a record of how the project ran; none should be run.
+
 This directory holds the canonical source for reusable project skills.
 
 The goal is:

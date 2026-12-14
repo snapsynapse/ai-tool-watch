@@ -8,6 +8,8 @@ description: >-
   consumer-facing AI products, self-hosted runtimes, and open model access.
 ---
 
+> **Retired 2026-12-14.** AI Tool Watch is a frozen reference (see `design/FREEZE.md`). This skill is kept as a record; do not run it. Scans, verification, issue resolution and promotion stopped with the freeze.
+
 # Capability Scanner
 
 Use this skill to assess whether a product, implementation, model-access

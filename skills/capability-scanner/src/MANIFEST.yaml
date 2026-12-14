@@ -23,7 +23,7 @@ files:
   - path: SKILL.md
     role: skill
     version: 2.1
-    hash: sha256:095344760674ebf6dfe8e137be6e6aa6639f36d5020295bf1a72f3f8c44eaec7
+    hash: sha256:f351ee1a4207d661d06f1672503e3c0a8ec763af398e56e1cf6b04b0557c4677
   - path: CHANGELOG.md
     role: reference
     version: 2.1

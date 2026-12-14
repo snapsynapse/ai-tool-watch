@@ -5,6 +5,8 @@ argument-hint: [capability-id | group-name | "all"]
 allowed-tools: Bash, Read, Edit, Write, Grep, Glob, Task
 ---
 
+> **Retired 2026-12-14.** AI Tool Watch is a frozen reference (see `design/FREEZE.md`). This skill is kept as a record; do not run it. Scans, verification, issue resolution and promotion stopped with the freeze.
+
 # Capability Audit
 
 You are auditing capability coverage for the AI Capability Reference project at `/Users/snap/Git/ai-capability-reference`.

@@ -207,7 +207,7 @@
 
 <p>That's the whole stack: markdown files, one build script, and Git.</p>
 
-<p>Contributing doesn't require a dev environment. You edit a <code>.md</code> or <code>.yml</code> file, open a PR, and CI validates the candidate. Deployment requires explicit manual dispatch. If you can read a markdown table, you can read (and fix) the data. See <a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/design/ARCHITECTURE_PATTERNS.md">design/ARCHITECTURE_PATTERNS.md</a> for the full architectural rationale.</p>
+<p>No dev environment was needed to change the data: a <code>.md</code> or <code>.yml</code> edit went through a pull request, and CI validated the candidate. If you can read a markdown table, you can read the data. See <a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/design/ARCHITECTURE_PATTERNS.md">design/ARCHITECTURE_PATTERNS.md</a> for the full architectural rationale.</p>
 
 <h2>What's covered</h2>
 
@@ -275,14 +275,7 @@
 
 <h2>Contributing</h2>
 
-<p>Routine factual updates and new features are frozen. For preservation fixes, see <a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
-
-<p>Quick version:</p>
-<p>1. Edit the relevant record in <code>data/platforms/</code>, <code>data/products/</code>, or <code>data/implementations/</code> (records under <code>data/archive/</code> are frozen; don't edit them)</p>
-<p>2. Include or preserve the evidence source link</p>
-<p>3. Run <code>node scripts/sync-evidence.js</code></p>
-<p>4. Run <code>node scripts/validate-ontology.js</code></p>
-<p>5. Submit a PR</p>
+<p>Contributions are closed. Factual updates and new features stopped with the freeze. The owner may still correct a single claim shown to be wrong, as a dated <code>[Correction]</code> that leaves its Verified and Checked dates unchanged. <a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> keeps the historical contribution mechanics.</p>
 
 <h2>Local development</h2>
 
@@ -310,19 +303,18 @@
 
 <h2>Deployment</h2>
 
-<p>The site prepares and deploys one reviewed artifact on every push to <code>main</code> and after each completed Verify Features run. Pull requests validate the source tree and prepare the artifact but do not deploy it.</p>
+<p>Pushes and pull requests validate the source tree and prepare one reviewed artifact. Only a manual dispatch of Build and Deploy from <code>main</code> publishes it.</p>
 
 <h3>How it works</h3>
 
 <p>1. <strong>Validate and prepare jobs</strong> (<code>.github/workflows/build.yml</code>)</p>
 <p>   - Validates the committed source/evidence tree, then runs <code>node scripts/prepare-publication.js</code></p>
 <p>   - Synchronizes canonical evidence, generates <code>docs/</code>, validates the generated site and a human/API/MCP fixture, and writes <code>docs/publication-manifest.json</code></p>
-<p>   - If the push or post-verification run changes canonical inputs or generated output, commits the scoped source and <code>docs/</code> paths with <code>[skip ci]</code></p>
 <p>   - Uploads the resulting <code>reviewed-publication</code> artifact, including hidden files</p>
 
 <p>2. <strong>Deploy job</strong> (same workflow)</p>
 <p>   - Downloads and verifies the reviewed artifact in a fresh directory before uploading it to GitHub Pages</p>
-<p>   - Runs on pushes to <code>main</code> and after Verify Features runs, not PRs</p>
+<p>   - Runs only on manual dispatch from <code>main</code>; waits until the run lists the Pages artifact, then deploys</p>
 
 <p>The artifact boundary is local and CI evidence only. It does not establish a hosted deployment, direct-email delivery, or independent missed-run monitoring.</p>
 
@@ -342,16 +334,13 @@
 <li><a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/design/ARCHITECTURE_PATTERNS.md">ARCHITECTURE_PATTERNS.md</a> — The nine patterns that compose the system</li>
 <li><a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/design/ONTOLOGY.md">ONTOLOGY.md</a> — Core entity types and relationships</li>
 <li><a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/design/ACCESS_LAYERS.md">ACCESS_LAYERS.md</a> — SEO, JSON API, and MCP layer design</li>
-<li><a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/design/ROADMAP.md">ROADMAP.md</a> — Current project status and outstanding work</li>
+<li><a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/design/ROADMAP.md">ROADMAP.md</a> — Roadmap as it stood at the freeze (history)</li>
 <li><a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/INTENT.md">INTENT.md</a> — Purpose, invariants, scope, and current review decision</li>
 <li><a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/design/WHY_THIS_EXISTS.md">WHY_THIS_EXISTS.md</a> — The problem this project was built to solve</li>
 <li><a href="https://github.com/snapsynapse/graceful-boundaries">Graceful Boundaries</a> — Specification for structured refusal and constructive guidance, applied to the MCP server's error responses</li>
 <p></ul></p>
 <p>Skills: <a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/skills/">skills/</a> (<a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/skills/README.md">README</a>)</p>
 
-<h2>Sponsor</h2>
-
-<p>AI Tool Watch is free and open. If you rely on this reference, consider <a href="https://github.com/sponsors/snapsynapse">sponsoring its upkeep</a> to keep the verification pipeline running. See <a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/SPONSORS.md">SPONSORS.md</a>.</p>
 
 <h2>Stewardship and use</h2>
 
@@ -368,7 +357,7 @@
 
 <hr>
 
-<strong>Found an error?</strong> <a href="https://github.com/snapsynapse/ai-tool-watch/issues">Open an issue</a> or submit a PR!
+<p>AI Tool Watch is a frozen reference. <a href="https://aitool.watch/#record-video">Watch the project record</a>.</p>
 
         </div>
 

@@ -41,7 +41,7 @@ There is no database, no framework, and no dependencies. Every piece of data liv
 
 That's the whole stack: markdown files, one build script, and Git.
 
-Contributing doesn't require a dev environment. You edit a `.md` or `.yml` file, open a PR, and CI validates the candidate. Deployment requires explicit manual dispatch. If you can read a markdown table, you can read (and fix) the data. See [design/ARCHITECTURE_PATTERNS.md](design/ARCHITECTURE_PATTERNS.md) for the full architectural rationale.
+No dev environment was needed to change the data: a `.md` or `.yml` edit went through a pull request, and CI validated the candidate. If you can read a markdown table, you can read the data. See [design/ARCHITECTURE_PATTERNS.md](design/ARCHITECTURE_PATTERNS.md) for the full architectural rationale.
 
 ## What's covered
 
@@ -118,14 +118,7 @@ The reference is no longer refreshed. Use each record's original Verified and Ch
 
 ## Contributing
 
-Routine factual updates and new features are frozen. For preservation fixes, see [CONTRIBUTING.md](CONTRIBUTING.md).
-
-Quick version:
-1. Edit the relevant record in `data/platforms/`, `data/products/`, or `data/implementations/` (records under `data/archive/` are frozen; don't edit them)
-2. Include or preserve the evidence source link
-3. Run `node scripts/sync-evidence.js`
-4. Run `node scripts/validate-ontology.js`
-5. Submit a PR
+Contributions are closed. Factual updates and new features stopped with the freeze. The owner may still correct a single claim shown to be wrong, as a dated `[Correction]` that leaves its Verified and Checked dates unchanged. [CONTRIBUTING.md](CONTRIBUTING.md) keeps the historical contribution mechanics.
 
 ## Local development
 
@@ -154,19 +147,18 @@ Data format: [data/_schema.md](data/_schema.md). Ontology schema: [design/SCHEMA
 
 ## Deployment
 
-The site prepares and deploys one reviewed artifact on every push to `main` and after each completed Verify Features run. Pull requests validate the source tree and prepare the artifact but do not deploy it.
+Pushes and pull requests validate the source tree and prepare one reviewed artifact. Only a manual dispatch of Build and Deploy from `main` publishes it.
 
 ### How it works
 
 1. **Validate and prepare jobs** (`.github/workflows/build.yml`)
    - Validates the committed source/evidence tree, then runs `node scripts/prepare-publication.js`
    - Synchronizes canonical evidence, generates `docs/`, validates the generated site and a human/API/MCP fixture, and writes `docs/publication-manifest.json`
-   - If the push or post-verification run changes canonical inputs or generated output, commits the scoped source and `docs/` paths with `[skip ci]`
    - Uploads the resulting `reviewed-publication` artifact, including hidden files
 
 2. **Deploy job** (same workflow)
    - Downloads and verifies the reviewed artifact in a fresh directory before uploading it to GitHub Pages
-   - Runs on pushes to `main` and after Verify Features runs, not PRs
+   - Runs only on manual dispatch from `main`; waits until the run lists the Pages artifact, then deploys
 
 The artifact boundary is local and CI evidence only. It does not establish a hosted deployment, direct-email delivery, or independent missed-run monitoring.
 
@@ -186,16 +178,13 @@ Architecture, ontology, and project status docs live in [design/](design/):
 - [ARCHITECTURE_PATTERNS.md](design/ARCHITECTURE_PATTERNS.md) — The nine patterns that compose the system
 - [ONTOLOGY.md](design/ONTOLOGY.md) — Core entity types and relationships
 - [ACCESS_LAYERS.md](design/ACCESS_LAYERS.md) — SEO, JSON API, and MCP layer design
-- [ROADMAP.md](design/ROADMAP.md) — Current project status and outstanding work
+- [ROADMAP.md](design/ROADMAP.md) — Roadmap as it stood at the freeze (history)
 - [INTENT.md](INTENT.md) — Purpose, invariants, scope, and current review decision
 - [WHY_THIS_EXISTS.md](design/WHY_THIS_EXISTS.md) — The problem this project was built to solve
 - [Graceful Boundaries](https://github.com/snapsynapse/graceful-boundaries) — Specification for structured refusal and constructive guidance, applied to the MCP server's error responses
 
 Skills: [skills/](skills/) ([README](skills/README.md))
 
-## Sponsor
-
-AI Tool Watch is free and open. If you rely on this reference, consider [sponsoring its upkeep](https://github.com/sponsors/snapsynapse) to keep the verification pipeline running. See [SPONSORS.md](SPONSORS.md).
 
 ## Stewardship and use
 
@@ -212,4 +201,4 @@ With help from Claude Code, of course.
 
 ---
 
-**Found an error?** [Open an issue](https://github.com/snapsynapse/ai-tool-watch/issues) or submit a PR!
+AI Tool Watch is a frozen reference. [Watch the project record](https://aitool.watch/#record-video).

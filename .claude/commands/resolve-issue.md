@@ -5,6 +5,8 @@ argument-hint: [issue-number | "all" | "batch <label-or-keyword>"]
 allowed-tools: Bash, Read, Edit, Write, Grep, Glob, WebFetch, Task
 ---
 
+> **Retired 2026-12-14.** AI Tool Watch is a frozen reference: verification issues are no longer triaged or resolved. A reported wrong claim goes to Sam for a single-row `[Correction]` (see CLAUDE.md "Current state").
+
 # /resolve-issue (alias)
 
 This is a thin alias for the generic `/resolve-gh-issue` skill, retained for muscle-memory continuity in this repo.
