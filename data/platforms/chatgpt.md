@@ -625,7 +625,7 @@ Available globally.
 | Chrome | ❌ |  |
 | web | ✅ |  |
 | terminal | ❌ |  |
-| API | ✅ | OpenAI API |
+| API | ❌ | Deep research API models (o3-deep-research) shut down 2026-07-23 |
 
 ### Regional
 
@@ -638,12 +638,13 @@ Available globally.
 ### Sources
 
 - [Deep Research Help](https://help.openai.com/en/articles/11011518-chatgpt-deep-research)
-- [Deep Research API Guide](https://developers.openai.com/api/docs/guides/deep-research)
+- [o3-deep-research model (shut down)](https://developers.openai.com/api/docs/models/o3-deep-research)
 
 ### Changelog
 
 | Date | Change |
 |------|--------|
+| 2026-12-14T12:00Z | [Correction] API ✅ → ❌: OpenAI's o3-deep-research model page says the deep research API models shut down 2026-07-23; the retired Deep Research API guide (dead link, #657) replaced with that page. Only the API row was rechecked; Verified/Checked dates unchanged |
 | 2026-08-15T12:00Z | [Verified] Plan renamed Team → Business (OpenAI help-center rename FAQ, effective 2025-08-29) |
 | 2026-02-28T12:00Z | [Verified] Free tier access added (5 lightweight queries/month via o4-mini); Plus/Pro limits updated to include lightweight queries; Team/Enterprise rows added |
 | 2025-02-03T12:00Z | Initial entry |

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-14T17:31:47.323Z",
+    "generated": "2026-12-14T17:38:22.988Z",
     "version": "1.0",
     "count": 94,
     "reference": {
@@ -452,11 +452,15 @@
           "url": "https://help.openai.com/en/articles/11011518-chatgpt-deep-research"
         },
         {
-          "title": "Deep Research API Guide",
-          "url": "https://developers.openai.com/api/docs/guides/deep-research"
+          "title": "o3-deep-research model (shut down)",
+          "url": "https://developers.openai.com/api/docs/models/o3-deep-research"
         }
       ],
       "changelog": [
+        {
+          "date": "2026-12-14T12:00Z",
+          "change": "[Correction] API ✅ → ❌: OpenAI's o3-deep-research model page says the deep research API models shut down 2026-07-23; the retired Deep Research API guide (dead link, #657) replaced with that page. Only the API row was rechecked; Verified/Checked dates unchanged"
+        },
         {
           "date": "2026-08-15T12:00Z",
           "change": "[Verified] Plan renamed Team → Business (OpenAI help-center rename FAQ, effective 2025-08-29)"

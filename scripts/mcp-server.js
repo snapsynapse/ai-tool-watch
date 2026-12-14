@@ -52,7 +52,7 @@ const VALID_IDS = {
 // Helpers
 // ---------------------------------------------------------------------------
 
-const SERVER_INFO = { name: 'ai-tool-watch', version: '2.0.0' };
+const SERVER_INFO = { name: 'ai-tool-watch', version: '4.2.0' };
 const SUPPORTED_PROTOCOL_VERSIONS = ['2026-07-28', '2024-11-05'];
 const LEGACY_PROTOCOL_VERSION = '2024-11-05';
 const PROTOCOL_VERSION_META_KEY = 'io.modelcontextprotocol/protocolVersion';

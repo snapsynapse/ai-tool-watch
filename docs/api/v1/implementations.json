@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-14T17:31:47.323Z",
+    "generated": "2026-12-14T17:38:22.988Z",
     "version": "1.0",
     "count": 87,
     "reference": {
@@ -1122,8 +1122,8 @@
         {
           "surface": "api",
           "name": "API",
-          "available": true,
-          "notes": "OpenAI API"
+          "available": false,
+          "notes": "Deep research API models (o3-deep-research) shut down 2026-07-23"
         }
       ],
       "talking_point": "Deep Research lets ChatGPT spend minutes researching a topic thoroughly. **Now available on all plans including free**—free users get 5 lightweight queries/month (powered by o4-mini). Plus gets 10 full + 15 lightweight per month; Pro gets 125 + 125.",

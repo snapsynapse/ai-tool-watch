@@ -602,7 +602,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="feature-card" id="chatgpt-deep-research" data-category="research" data-prices="0_8_20_200_team_enterprise" data-surfaces="windows_macos_ios_android_web_api">
+                <div class="feature-card" id="chatgpt-deep-research" data-category="research" data-prices="0_8_20_200_team_enterprise" data-surfaces="windows_macos_ios_android_web">
                     <div class="card-main">
                         <div class="feature-header">
                             <h3><a href="https://help.openai.com/en/articles/11011518-chatgpt-deep-research" target="_blank" class="feature-link">Deep Research</a></h3>
@@ -637,10 +637,10 @@
                         </div>
                         <div class="talking-point" role="button" tabindex="0" aria-label="Click to copy talking point" onclick="copyTalkingPoint(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();copyTalkingPoint(this)}">Deep Research lets ChatGPT spend minutes researching a topic thoroughly. <strong>Now available on all plans including free</strong>—free users get 5 lightweight queries/month (powered by o4-mini). Plus gets 10 full + 15 lightweight per month; Pro gets 125 + 125.</div>
                         
-                        <p class="feature-sources">Sources: <a href="https://help.openai.com/en/articles/11011518-chatgpt-deep-research" target="_blank" rel="noopener noreferrer">Deep Research Help</a> · <a href="https://developers.openai.com/api/docs/guides/deep-research" target="_blank" rel="noopener noreferrer">Deep Research API Guide</a></p>
+                        <p class="feature-sources">Sources: <a href="https://help.openai.com/en/articles/11011518-chatgpt-deep-research" target="_blank" rel="noopener noreferrer">Deep Research Help</a> · <a href="https://developers.openai.com/api/docs/models/o3-deep-research" target="_blank" rel="noopener noreferrer">o3-deep-research model (shut down)</a></p>
                     </div>
                     <div class="surface-column">
-                        <span class="plat-icon yes" title="Windows">Windows</span><span class="plat-icon yes" title="macOS">macOS</span><span class="plat-icon no" title="Linux">Linux</span><span class="plat-icon yes" title="iOS">iOS</span><span class="plat-icon yes" title="Android">Android</span><span class="plat-icon no" title="Chrome">Chrome</span><span class="plat-icon yes" title="web">web</span><span class="plat-icon no" title="terminal">terminal</span><span class="plat-icon yes" title="API">API</span>
+                        <span class="plat-icon yes" title="Windows">Windows</span><span class="plat-icon yes" title="macOS">macOS</span><span class="plat-icon no" title="Linux">Linux</span><span class="plat-icon yes" title="iOS">iOS</span><span class="plat-icon yes" title="Android">Android</span><span class="plat-icon no" title="Chrome">Chrome</span><span class="plat-icon yes" title="web">web</span><span class="plat-icon no" title="terminal">terminal</span><span class="plat-icon no" title="API">API</span>
                         <div class="surface-dates">
                             <span class="date-item launched clickable" title="Launched" onclick="showChangelog('chatgpt-deep-research')"><span class="date-emoji">🚀</span><span class="date-value">2025-02-03</span></span><span class="date-item verified" title="Confirmed against the vendor's own source" aria-label="Confirmed against vendor source"><span class="date-emoji">✓</span><span class="date-value">2026-09-28</span></span><span class="date-item checked" title="Last checked for changes" aria-label="Last checked for changes"><span class="date-emoji">👁</span><span class="date-value">2026-09-28</span></span>
                         </div>
@@ -3749,7 +3749,8 @@
                 launched: "2025-02-03T12:00Z",
                 verified: "2026-09-28",
                 checked: "2026-09-28",
-                changes: [{ date: "2026-08-15T12:00Z", change: "[Verified] Plan renamed Team → Business (OpenAI help-center rename FAQ, effective 2025-08-29)" },
+                changes: [{ date: "2026-12-14T12:00Z", change: "[Correction] API ✅ → ❌: OpenAI's o3-deep-research model page says the deep research API models shut down 2026-07-23; the retired Deep Research API guide (dead link, #657) replaced with that page. Only the API row was rechecked; Verified/Checked dates unchanged" },
+                { date: "2026-08-15T12:00Z", change: "[Verified] Plan renamed Team → Business (OpenAI help-center rename FAQ, effective 2025-08-29)" },
                 { date: "2026-02-28T12:00Z", change: "[Verified] Free tier access added (5 lightweight queries/month via o4-mini); Plus/Pro limits updated to include lightweight queries; Team/Enterprise rows added" },
                 { date: "2025-02-03T12:00Z", change: "Initial entry" }]
             },
