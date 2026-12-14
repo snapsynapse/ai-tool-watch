@@ -1,4 +1,10 @@
 # AI Tool Watch intent
+
+Project status: Inactive (repostatus.org), as of 2026-12-10.
+## Frozen reference, 2026-11-20
+Sam selected freeze first, retaining the website, JSON API and local read-only MCP as dated references. This supersedes the maintenance, scheduled-verification activation, distribution and year-end continuation plans below. The GitHub repository remains unarchived; archiving is a separate later decision.
+Updates and scheduled verification stop. Preserve all source records, evidence, Verified and Checked dates, and the earlier 2026-10-11 archive. Freeze is not a claim that the data was verified on November 20. Build timestamps describe artifact generation only. Show the frozen status across human and machine surfaces.
+Retain local/manual validation and explicit manual deployment for preservation work. No paid canary, provider call, factual refresh, distribution campaign, package publication or analytics-worktree integration is selected. See [design/FREEZE.md](design/FREEZE.md) for controls, delivery status and disposition of remaining work.
 ## What this product is
 AI Tool Watch is a structured, evidence-backed reference for what consumer AI products can do, on which plans, on which surfaces, and under which constraints. It covers hosted consumer AI products from providers with roughly 1% or greater public market share: currently ChatGPT, Claude, Gemini, Copilot, Perplexity, Grok, and Meta AI. Self-hosted runtimes and open-model access records were frozen into an archived section on 2026-10-11 (see Status and review). It publishes a generated static website, JSON API, and read-only MCP server at https://aitool.watch/. It is owned by Snap Synapse LLC and MIT-licensed.
 ## Why it exists

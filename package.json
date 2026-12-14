@@ -32,6 +32,7 @@
   "main": "scripts/mcp-server.js",
   "files": [
     "scripts/mcp-server.js",
+    "scripts/reference-status.js",
     "docs/api/v1/*.json",
     "docs/agents.json",
     "mcp.json",

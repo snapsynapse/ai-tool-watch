@@ -18,6 +18,7 @@ test('npm metadata exposes the zero-dependency MCP server and only its runtime s
     assert.equal(packageMetadata.dependencies, undefined);
     assert.deepEqual(packageMetadata.files, [
         'scripts/mcp-server.js',
+        'scripts/reference-status.js',
         'docs/api/v1/*.json',
         'docs/agents.json',
         'mcp.json',

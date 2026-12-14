@@ -16,6 +16,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const REFERENCE_STATUS = require('./reference-status');
 
 // ---------------------------------------------------------------------------
 // Data loading
@@ -60,7 +61,8 @@ function meta() {
     return {
         generated: data.index?.meta?.generated || null,
         server: `${SERVER_INFO.name}/${SERVER_INFO.version}`,
-        freshness_note: 'Check the verified date on each record before presenting data as current.'
+        reference: REFERENCE_STATUS,
+        freshness_note: REFERENCE_STATUS.notice
     };
 }
 

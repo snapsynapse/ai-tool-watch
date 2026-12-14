@@ -41,3 +41,12 @@ venv/
 
 # Handoff documents for AI assistants — not for public repo
 handoffs/
+
+# --- baseline additions (automated audit 2026-12-10) ---
+.env.*
+.vercel/
+dist/
+build/
+working/
+.playwright-mcp/
+.search-evidence-private/

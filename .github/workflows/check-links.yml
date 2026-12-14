@@ -1,11 +1,7 @@
 name: Check Links
 
 on:
-  # Weekly schedule - Saturdays at 00:00 UTC (day before feature verification on Sundays)
-  schedule:
-    - cron: '0 0 * * 6'
-
-  # Manual trigger
+  # Frozen reference: manual use only; no scheduled execution.
   workflow_dispatch:
     inputs:
       platform:

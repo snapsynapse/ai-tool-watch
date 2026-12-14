@@ -22,10 +22,10 @@ test('the Pages deploy job verifies the fresh downloaded artifact', () => {
     assert.doesNotMatch(build, /deploy-ftp|FTP_/);
 });
 
-test('a completed Verify Features run triggers the deploy instead of a fixed cron', () => {
-    assert.match(build, /workflow_run:\n\s+workflows: \[Verify Features\]\n\s+types: \[completed\]\n\s+branches: \[main\]/);
-    assert.doesNotMatch(build, /^\s+schedule:/m);
-    assert.match(pagesDeploy, /if: \(github\.event_name == 'push' \|\| github\.event_name == 'workflow_run'\)/);
+test('frozen publication is manual and cannot follow verifier completion', () => {
+    assert.match(build, /^  workflow_dispatch:/m);
+    assert.doesNotMatch(build, /^\s+(schedule|workflow_run):/m);
+    assert.match(pagesDeploy, /if: github\.event_name == 'workflow_dispatch' && github\.ref == 'refs\/heads\/main'/);
 });
 
 test('only preparation can write, and it stages canonical evidence with its docs artifact', () => {

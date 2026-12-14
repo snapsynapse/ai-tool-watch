@@ -4,7 +4,9 @@
 
 A plain-English reference for AI capabilities, plans, constraints, and implementations across hosted consumer AI products from providers with roughly 1% or greater public market share (ChatGPT, Claude, Gemini, Copilot, Grok, Perplexity, Meta AI).
 
-Maintained by Snap Synapse. Every claim carries its primary source and last-verified date.
+Frozen reference since 2026-11-20. Updates and scheduled verification have stopped. Claims retain their original verification dates and may be outdated. Build timestamps do not indicate source verification.
+
+Preserved by Snap Synapse. Every claim retains its primary source and original last-verified date.
 
 ## What this site covers
 

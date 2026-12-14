@@ -1,4 +1,7 @@
 # Scheduled verification activation handoff
+
+Freeze disposition, 2026-11-20: this document preserves historical mechanics and unresolved evidence. The owner selected a frozen reference, superseding activation and recurring maintenance. Do not resume canaries, provider calls, schedules or distribution from this queue. Current operations and remaining delivery steps are in [freeze operations](FREEZE.md).
+
 Scope: AI Tool Watch only. Recorded October 26, 2026 America/Denver, October 27 UTC. This is the remaining-work handoff for restoring the existing verification schedule, not an instruction to spend or activate it during the parser repair.
 ## Current controls
 | Control | Verified value | Meaning |

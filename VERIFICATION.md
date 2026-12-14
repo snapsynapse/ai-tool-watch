@@ -1,5 +1,8 @@
 # Automated Feature Verification
 
+Freeze disposition, 2026-11-20: this document preserves historical mechanics and unresolved evidence. The owner selected a frozen reference, superseding activation and recurring maintenance. Do not resume canaries, provider calls, schedules or distribution from this queue. Current operations and remaining delivery steps are in [freeze operations](design/FREEZE.md).
+
+
 The collector compares stored AI-tool features with cited provider responses. It produces observations and pending review findings. It does not accept editorial changes, publish model agreement as a verified fact, or prove that all tool information is current.
 
 ## Outcomes and process exits

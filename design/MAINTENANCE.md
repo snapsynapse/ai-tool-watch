@@ -1,4 +1,7 @@
 # Maintenance queue
+
+Freeze disposition, 2026-11-20: this document preserves historical mechanics and unresolved evidence. The owner selected a frozen reference, superseding activation and recurring maintenance. Do not resume canaries, provider calls, schedules or distribution from this queue. Current operations and remaining delivery steps are in [freeze operations](FREEZE.md).
+
 Scope: AI Tool Watch only, under Snap Synapse stewardship. `INTENT.md` owns product decisions. This document owns remaining maintenance work; it is not a publication or spending approval.
 ## Recovery checkpoint, 2026-10-24
 The local checkout was fast-forwarded to `c22bb22`, preserving the owner's existing `INTENT.md` edits. The initial recovery checkpoint was local and uncommitted; the subsequent delivery authorization and link correction are recorded below. Its dated evidence is [maintenance-recovery-2026-10-24.json](evidence/maintenance-recovery-2026-10-24.json).

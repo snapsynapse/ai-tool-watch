@@ -10,6 +10,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const REFERENCE_STATUS = require('./reference-status');
 
 // Paths
 const ROOT_DIR = path.join(__dirname, '..');
@@ -627,7 +628,7 @@ function loadFramingCache(filepath) {
  * @returns {string} 2-3 sentence framing text
  */
 function generateTemplateFraming(pageType, context) {
-    const now = new Date();
+    const now = new Date(`${REFERENCE_STATUS.frozen_on}T12:00:00Z`);
     const monthYear = now.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
 
     switch (pageType) {
@@ -1193,7 +1194,7 @@ function renderSiteNav(activePage, prefix) {
 function renderSharedFooter() {
     return `<footer>
             <p>
-                Maintained by <a href="https://github.com/snapsynapse">SnapSynapse</a>, with public issues and pull requests welcome.
+                Frozen reference preserved by <a href="https://github.com/snapsynapse">Snap Synapse</a>. Updates have stopped.
                 <a href="${REPO_ISSUES_URL}">Open an issue</a> or
                 <a href="${REPO_PULLS_URL}">submit a PR</a>.
             </p>
@@ -3198,6 +3199,7 @@ function buildDataExport(ontologyData) {
     return {
         meta: {
             built: new Date().toISOString(),
+            reference: REFERENCE_STATUS,
             version: 1,
             counts: {
                 providers: providers.length,
@@ -4736,7 +4738,9 @@ function generateLlmsTxt(ontologyData) {
 
 A plain-English reference for AI capabilities, plans, constraints, and implementations across hosted consumer AI products from providers with roughly 1% or greater public market share (ChatGPT, Claude, Gemini, Copilot, Grok, Perplexity, Meta AI).
 
-Maintained by Snap Synapse. Every claim carries its primary source and last-verified date.
+${REFERENCE_STATUS.notice}
+
+Preserved by Snap Synapse. Every claim retains its primary source and original last-verified date.
 
 ## What this site covers
 
@@ -4852,6 +4856,7 @@ function generateAgentsJson(ontologyData) {
         license: 'MIT',
         maintainer: 'Snap Synapse LLC',
         generated: timestamp,
+        reference: REFERENCE_STATUS,
         capabilities: {
             read: true,
             write: false,
@@ -4860,8 +4865,9 @@ function generateAgentsJson(ontologyData) {
             description: 'Read-only access to AI capability, product, and implementation data with search and comparison support.'
         },
         data_freshness: {
-            update_frequency: 'twice_weekly',
-            verification_method: 'Multi-model cascade (Gemini, Perplexity, Grok, Claude)',
+            update_frequency: 'none_frozen',
+            ...REFERENCE_STATUS,
+            verification_method: 'Historical multi-model cascade; scheduled verification stopped',
             freshness_fields: ['verified', 'checked', 'launched'],
             cache_ttl_hours: 24
         },
@@ -5171,6 +5177,7 @@ function main() {
     const apiExport = buildAPIExport(ontologyData, platforms);
     let apiTotalSize = 0;
     for (const [filename, data] of Object.entries(apiExport)) {
+        data.meta.reference = REFERENCE_STATUS;
         const content = JSON.stringify(data, null, 2);
         fs.writeFileSync(path.join(API_OUTPUT_DIR, filename), content);
         apiTotalSize += content.length;
@@ -5267,6 +5274,23 @@ function main() {
     const feedXml = generateFeedXml(platforms);
     fs.writeFileSync(path.join(outputDir, 'index.xml'), feedXml);
     console.log(`✅ index.xml (RSS feed) written (${(feedXml.length / 1024).toFixed(1)} KB)`);
+
+    function labelFrozenPages(dir) {
+        for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+            const file = path.join(dir, entry.name);
+            if (entry.isDirectory()) labelFrozenPages(file);
+            else if (entry.isFile() && entry.name.endsWith('.html')) {
+                const html = fs.readFileSync(file, 'utf8');
+                const notice = `<aside aria-label="Reference status" style="padding:1rem;background:#fff3cd;color:#302600;border-bottom:2px solid #806000;font:1rem/1.5 system-ui">${escapeHTML(REFERENCE_STATUS.notice)}</aside>`;
+                // Shared containers reserve space for fixed navigation at each breakpoint.
+                // Keep the notice inside that offset, rather than behind the header.
+                const container = /<(?:div|main)\b[^>]*class="[^"]*\bcontainer\b[^"]*"[^>]*>/i;
+                const entryPoint = container.test(html) ? container : /<body\b[^>]*>/i;
+                fs.writeFileSync(file, html.replace(entryPoint, opening => `${opening}\n${notice}`));
+            }
+        }
+    }
+    labelFrozenPages(outputDir);
 }
 
 main();
