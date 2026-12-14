@@ -48,13 +48,13 @@ jobs:
       artifact_sha256: ${{ steps.receipt.outputs.artifact_sha256 }}
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          persist-credentials: true
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -64,22 +64,9 @@ jobs:
       - name: Prepare reviewed publication artifact
         run: node scripts/prepare-publication.js
 
-      - name: Check for changes
-        id: changes
-        run: |
-          if [[ -n $(git status --porcelain -- data/platforms/ data/watchlist/ data/evidence/index.json docs/) ]]; then
-            echo "changed=true" >> $GITHUB_OUTPUT
-          fi
-
-      - name: Commit updated dashboard
-        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && steps.changes.outputs.changed == 'true'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/platforms/ data/watchlist/ data/evidence/index.json docs/
-          git commit -m "Rebuild dashboard [skip ci]"
-          git push origin HEAD:${{ github.ref_name }}
-
+      # Frozen reference: the deployed artifact is built from the committed source.
+      # The run no longer commits its rebuild back to main, so a manual deploy adds no
+      # "Rebuild dashboard" commit; build timestamps differ only inside the artifact.
       - name: Upload reviewed publication artifact
         uses: actions/upload-artifact@v4
         with:

@@ -5,8 +5,15 @@
     <link>https://aitool.watch/</link>
     <description>Recent AI feature launches and changes across ChatGPT, Claude, Gemini, Copilot, Grok, Perplexity, and Meta AI.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:31:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:38:23 GMT</lastBuildDate>
     <atom:link href="https://aitool.watch/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>ChatGPT — [Correction] API ✅ → ❌: OpenAI&apos;s o3-deep-research model page says the deep research API models shut down 2026-07-23; the retired Deep Research API guide (dead link, #657) replaced with that page. Only the API row was rechecked; Verified/Checked dates unchanged</title>
+        <link>https://aitool.watch/implementations.html#chatgpt-deep-research</link>
+        <guid isPermaLink="false">https://aitool.watch/implementations.html#impl-chatgpt-deep-research?d=2026-12-14</guid>
+        <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+        <description>ChatGPT: [Correction] API ✅ → ❌: OpenAI&apos;s o3-deep-research model page says the deep research API models shut down 2026-07-23; the retired Deep Research API guide (dead link, #657) replaced with that page. Only the API row was rechecked; Verified/Checked dates unchanged</description>
+    </item>
     <item>
         <title>Perplexity — Replaced the dead FAQ index with official Focus-mode and Pro Search help articles; added the documented organization-account caveat and narrowed examples to academic sources. Existing plan/platform rows and Verified/Checked dates are preserved; these articles do not re-establish every entitlement or platform claim (#656)</title>
         <link>https://aitool.watch/implementations.html#perplexity-focus-modes</link>
@@ -349,13 +356,6 @@
         <guid isPermaLink="false">https://aitool.watch/implementations.html#impl-microsoft-copilot-copilot-connectors?d=2026-09-23</guid>
         <pubDate>Wed, 23 Sep 2026 12:00:00 GMT</pubDate>
         <description>Microsoft Copilot: [Correction] Restored Microsoft&apos;s February 2026 &quot;What&apos;s New&quot; post, removed 2026-04-23 after repeated link-checker flags. Those were false positives: the server answers HEAD with 400 while GET redirects to the live post (fixed in #640). It names the federated connectors in the talking point (plus Canva) and describes them as Public Preview across all tenants. Current preview/GA status was not re-verified</description>
-    </item>
-    <item>
-        <title>Gemini — Record retitled Extensions → Connected Apps (Extensions) to match Google&apos;s current name for the feature. Implementation ID `gemini-extensions` is unchanged so API and page links stay stable</title>
-        <link>https://aitool.watch/implementations.html#gemini-connected-apps-extensions</link>
-        <guid isPermaLink="false">https://aitool.watch/implementations.html#impl-gemini-connected-apps-extensions?d=2026-09-23</guid>
-        <pubDate>Wed, 23 Sep 2026 12:00:00 GMT</pubDate>
-        <description>Gemini: Record retitled Extensions → Connected Apps (Extensions) to match Google&apos;s current name for the feature. Implementation ID `gemini-extensions` is unchanged so API and page links stay stable</description>
     </item>
 </channel>
 </rss>

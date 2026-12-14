@@ -28,13 +28,13 @@ test('frozen publication is manual and cannot follow verifier completion', () =>
     assert.match(pagesDeploy, /if: github\.event_name == 'workflow_dispatch' && github\.ref == 'refs\/heads\/main'/);
 });
 
-test('only preparation can write, and it stages canonical evidence with its docs artifact', () => {
+test('frozen preparation is read-only and never commits its rebuild', () => {
     const prepare = build.slice(build.indexOf('  prepare-publication:\n'), build.indexOf('  deploy:\n'));
     assert.match(build, /^permissions:\n\s+contents: read/m);
-    assert.match(prepare, /permissions:\n\s+contents: write/);
+    assert.match(prepare, /permissions:\n\s+contents: read/);
     assert.match(prepare, /node scripts\/prepare-publication\.js/);
-    assert.match(prepare, /git status --porcelain -- data\/platforms\/ data\/watchlist\/ data\/evidence\/index\.json docs\//);
-    assert.match(prepare, /git add data\/platforms\/ data\/watchlist\/ data\/evidence\/index\.json docs\//);
+    assert.doesNotMatch(prepare, /git (add|commit|push)/);
+    assert.doesNotMatch(build, /contents: write/);
 });
 
 test('claim validation blocks preparation and deployment after the scheduled trial', () => {
