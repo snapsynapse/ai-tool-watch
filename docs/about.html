@@ -81,7 +81,7 @@
         .about-content th, .about-content td { padding: 0.5rem; text-align: left; border-bottom: 1px solid var(--card-border); }
         .about-content hr { border: none; border-top: 1px solid var(--card-border); margin: 2rem 0; }
     </style>
-    <!-- PostHog product analytics: cookieless, shared Snap Synapse project -->
+    <!-- PostHog product analytics: cookieless, named events only, shared Snap Synapse project -->
 <script>
 (function(){
   // Local files, previews, and alternate hostnames never ingest.
@@ -90,16 +90,50 @@
   posthog.init('phc_yvhBRWBzBcyTHFwqbAbX6coujC4UHiaAFaXG8uYRYzic', {
     api_host: 'https://us.i.posthog.com',
     person_profiles: 'identified_only',
-    persistence: 'memory',
+    // No cookies or browser storage. PostHog derives a daily-rotating
+    // server-side hash, so unique visitors and sessions count per day.
+    // Requires cookieless server hash mode in the project settings.
+    cookieless_mode: 'always',
     capture_pageview: true,
     capture_pageleave: true,
-    autocapture: true,
+    autocapture: false,
     capture_exceptions: true,
-    session_recording: {
-      maskAllInputs: true,
-      maskTextSelector: '*'
-    }
+    disable_session_recording: true
   });
+  // Named events only. Properties are fixed slugs or domains, never page text.
+  var FILTER_KINDS = { providerFilter: 'provider', categoryFilter: 'category', tierFilter: 'price', surfaceFilter: 'surface', surfaceFilterC: 'surface', gatingFilter: 'gating' };
+  // Matched on the link path suffix; plain strings avoid template-literal escaping.
+  var DOC_KINDS = [['/api/v1/USAGE.md', 'api_usage'], ['.json', 'api_json', '/api/v1/'], ['/agents.json', 'agents_json'], ['/llms.txt', 'llms_txt'], ['/ACCESS_LAYERS.md', 'access_layers'], ['/mcp.json', 'mcp'], ['/mcp-server.js', 'mcp'], ['npmjs.com/package/ai-tool-watch', 'mcp']];
+  function slug(v) { return /^[a-z0-9-]{1,80}$/.test(v || '') ? v : 'unknown'; }
+  function docKind(a) {
+    var href = a.href.split('#')[0].split('?')[0];
+    for (var i = 0; i < DOC_KINDS.length; i++) {
+      var d = DOC_KINDS[i];
+      if (href.slice(-d[0].length) === d[0] && (!d[2] || href.indexOf(d[2]) !== -1)) return d[1];
+    }
+    return null;
+  }
+  function onTalkingPoint(e) {
+    if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+    var tp = e.target.closest && e.target.closest('.talking-point');
+    if (!tp || e.target.closest('.notes-tooltip')) return;
+    var card = tp.closest('.feature-card');
+    posthog.capture('talking_point_copied', { implementation_id: slug(card && card.id) });
+  }
+  document.addEventListener('click', onTalkingPoint, true);
+  document.addEventListener('keydown', onTalkingPoint, true);
+  document.addEventListener('change', function(e) {
+    var kind = FILTER_KINDS[e.target && e.target.id];
+    if (kind) posthog.capture('filter_applied', { filter_kind: kind });
+  }, true);
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var kind = docKind(a);
+    if (kind) { posthog.capture('api_or_mcp_doc_viewed', { doc_kind: kind }); return; }
+    if (!a.matches('.bridge-evidence a, a.feature-link') || a.hostname === location.hostname) return;
+    posthog.capture('source_link_clicked', { destination_domain: a.hostname.replace(/^www[.]/, '') });
+  }, true);
 })();
 </script>
 </head>
@@ -229,7 +263,7 @@
 
 <h2>Analytics and privacy</h2>
 
-<p>Production pages use PostHog for cookieless site-use measurement in the shared Snap Synapse analytics project. Events are accepted only from <code>aitool.watch</code>; persistence is memory-only, person profiles require explicit identification, and session replay masks all page text and form inputs. The static site has no accounts or server-side user store. Direct JSON API reads and local MCP use are not measured by PostHog.</p>
+<p>Production pages use PostHog for cookieless site-use measurement in the shared Snap Synapse analytics project. Events are accepted only from <code>aitool.watch</code>. PostHog runs in cookieless mode: no cookies or browser storage, with daily unique visitors counted by a server-side hash that rotates daily. Autocapture and session replay are off. Besides page views and page leaves, the site sends four named events whose properties are fixed slugs or domains, never page text: <code>talking_point_copied</code> (implementation id), <code>filter_applied</code> (filter kind), <code>source_link_clicked</code> (destination domain), and <code>api_or_mcp_doc_viewed</code> (document kind). The static site has no accounts or server-side user store. Direct JSON API reads and local MCP use are not measured by PostHog.</p>
 
 <p>See <a href="https://github.com/snapsynapse/ai-tool-watch/blob/main/SECURITY.md">SECURITY.md</a> for the exact client-side configuration and data boundary.</p>
 

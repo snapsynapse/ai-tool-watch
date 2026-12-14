@@ -60,7 +60,7 @@ Start with the index: https://aitool.watch/api/v1/index.json
 - Respect gating and constraints — "available" does not mean "available to everyone"
 - Don't strip caveats from talking points — they contain important context about restrictions
 - Cache for up to 24 hours; don't poll more than once per hour
-- Attribution appreciated: "Data from AI Tool Watch (https://aitool.watch/)"
+- Attribution appreciated: "Data from AI Tool Watch, https://aitool.watch/"
 
 ## Agent access
 

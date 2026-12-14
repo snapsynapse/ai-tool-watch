@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "source_revision": "ce0670b58126cea3a7b64b9cf58dc72ab53c9d3d",
-  "reviewed_input_sha256": "2a7682875c8de92bc996e8a6bf31c42ace9784171e4ac24f08bc8f5e899c7cb1",
-  "artifact_sha256": "7b6fd9395ff7cd2a8b588596ce8a9f0c56bef643e1ede8e4e7c4940778c4d0b8",
+  "source_revision": "f161f4a425cd5fbf81bbe311efd8d762371644df",
+  "reviewed_input_sha256": "db1356e3a57e943481dc66eb744266e5496f307839079189d80b299932dc9224",
+  "artifact_sha256": "e719dc34e7c199ca6a1be14bb54cdeaa276a21c23f08dbd337a144fff10f1bc9",
   "files": [
     {
       "path": ".nojekyll",
@@ -14,59 +14,59 @@
     },
     {
       "path": "404.html",
-      "sha256": "1165963af80c6c17e5c409e1833e761e52bd2e633c2ada81d67e361f267d0bfa"
+      "sha256": "6b10beb3a8e503160bb2e89b9128b122a60c2e52f2ebff68265f909d13c749c9"
     },
     {
       "path": "about.html",
-      "sha256": "d519161bd844fc41bcff5353ee1963d8e95c06f448965435a310f63470f66d08"
+      "sha256": "7422a85dd6ab833ecc1c80e65211412b6db405d2c7fe6ca9488d723a35f9ec82"
     },
     {
       "path": "agents.json",
-      "sha256": "a1e9b97823e2bc2e1fdd1477905ef17ed3baca93bd63622191c6927b7e1c6d9b"
+      "sha256": "eb737b344ac300200b568362c2674b6d7a8d3e2ac6e44144b4becddda32e6a4e"
     },
     {
       "path": "api/v1/archive.json",
-      "sha256": "bbdc11f3f4ea904ed9a7ff8cee0a3611302c559fe8e82d38bb6158120241e8b1"
+      "sha256": "85102caa706e2a95ddbf799994c88e1c61d2a485d435bb451a6f26d28cb4e58a"
     },
     {
       "path": "api/v1/capabilities.json",
-      "sha256": "3dbb7bc986a28db086dd136df947f10e28cd68d2897ed1dd6b897826c229655a"
+      "sha256": "0db08ae2494e18704668660f8a4cd47882c215bfb4e44983d59dd6ddf2ec27e4"
     },
     {
       "path": "api/v1/capability-matrix.json",
-      "sha256": "dc4cad2c4df215b8fa3d3347683ea8bbe02c9b6e3c3a4b4e68be30a5c6acc1bd"
+      "sha256": "4e97b30c6f8fe003f85a57092086bf669b04f5008e12f0e903c992c2649c1213"
     },
     {
       "path": "api/v1/evidence.json",
-      "sha256": "e59244096ad6155bb8f1a3314b733b1352552b855298a6155a2e7ef7ae0f4046"
+      "sha256": "0380b9dcbf7a85a294d64a1180b41ad78701dcf5cdeecf3ca45f0a000885c5f1"
     },
     {
       "path": "api/v1/implementations.json",
-      "sha256": "71cc499ab0444d0f795e0916a23f48e4c18168d946b2fe7c09a6c9df05de9a5c"
+      "sha256": "d3008473f166abacb9ecab23ea8ddee3f75f3c5756d8ffcead94ccfb34ff294f"
     },
     {
       "path": "api/v1/index.json",
-      "sha256": "07967f096b56f9d478666bd343cf9346b9fe25f7191c909a478849ba0903d42a"
+      "sha256": "397f02a1a75d7971f891c44581f8256cfe6be1f5d602d1be11aac12fe3d295b8"
     },
     {
       "path": "api/v1/model-access.json",
-      "sha256": "cf55f3cd88f084fc5a4e584165d28a887886ae52b4f4164c3cfc10fb5d3172ed"
+      "sha256": "622c95f0b31ee405c01d064f70cd64eb39bf7be32bfa7c013e17a38a8271d6ed"
     },
     {
       "path": "api/v1/plan-entitlements.json",
-      "sha256": "e86694f3a52e85ff2843dbb936ff340887912a88db121d951961bbab7900142c"
+      "sha256": "39948415bb599f65e5f1448e2a55260f8712c0795a19bcc05a4ceed8f59bd29d"
     },
     {
       "path": "api/v1/product-comparisons.json",
-      "sha256": "e59ad9c21cb107e5c925ea8e4ba14e3c5336938cb2140e8bba9044748dac29e1"
+      "sha256": "f7d84ff2bd51c8ca9cfe9f8d041da4a9b37973347ba9f3236675cbc62e90485a"
     },
     {
       "path": "api/v1/products.json",
-      "sha256": "8a0680edcfe965122303dfcac1f2154f7ff2f91d6dfcaa446e42242104a8c708"
+      "sha256": "7001b92ae3ec35667a6d7b69642996863348dc45ff07fedafa21289cc6c4cec9"
     },
     {
       "path": "api/v1/providers.json",
-      "sha256": "a5c7cbd276f497d8661491d715d448a3818cabadf537d9ac3dc297bd7fab3457"
+      "sha256": "b354b76c41afcadc3a51a9a8bc7e48130725ff63278136e931fc00c6016f87d2"
     },
     {
       "path": "api/v1/USAGE.md",
@@ -74,7 +74,7 @@
     },
     {
       "path": "archive.html",
-      "sha256": "e7c1a8130ed32a7aa4b7f3f4b59aad89a55638da83f08bf4890efc74451bfad8"
+      "sha256": "5ec59386cb338e4927583dfd5994f94a90bd9c33b38cb64bf6cd2550504fee41"
     },
     {
       "path": "assets/apple-touch-icon.png",
@@ -86,7 +86,7 @@
     },
     {
       "path": "assets/data.json",
-      "sha256": "e9f727d2e685354a2206d6ab2f25de9ed44f19849d655015d99bb03cb5ef34eb"
+      "sha256": "54f13084bd43a24d2768bf7b1d9aea39a27606bd03dcc93a93ae27ad0c7bcf97"
     },
     {
       "path": "assets/export.js",
@@ -126,551 +126,551 @@
     },
     {
       "path": "best-for/conversations/index.html",
-      "sha256": "a871ec7ae458c88061523b8c87b6fe25fca1f833d7669f7eb971e9b3e9961d01"
+      "sha256": "49f895b2fb2277183e32b4fac3183279fd3a4694c80b1df876a2dfab59429b07"
     },
     {
       "path": "best-for/creative-work/index.html",
-      "sha256": "b2d1581c964f5ba3fb6a31f1060ae0f10b3d6af165358f1d861c4fd69c6185c0"
+      "sha256": "dc70831716f9e5c40bd0e9912c228e07d62250051bbafc30be31577f234f37d3"
     },
     {
       "path": "best-for/getting-things-done/index.html",
-      "sha256": "b48e137a2b3ef8f388f30b97270dacb2d24fe8226b9e479a5db59933d7688387"
+      "sha256": "354fa1c2b498451063d00785fa37defb22e5fc9c4adcbb2658a2d85977982c07"
     },
     {
       "path": "best-for/integrations/index.html",
-      "sha256": "4a019ca6e56da3c98745c6f1492ba497807ecd456c69eff3755ae2a4f777d1bb"
+      "sha256": "a141ddd2a39235da9e9e5e097f6b10e08d0593a100a7864d4b1a824cf5a4b60c"
     },
     {
       "path": "best-for/multi-device-access/index.html",
-      "sha256": "3a74bab3093fc9a1e4872557da130c541219b10f172d6ef50a8617452d966600"
+      "sha256": "ba9708e8f82215955266bfddb6f7ffc11de256851f3aa26f178b2bb89d9daaae"
     },
     {
       "path": "best-for/understanding-content/index.html",
-      "sha256": "ebd5e01a529921da971f935168630c3e3364d40ea7bd107549361aa4fdbd40c3"
+      "sha256": "fc0ff1c297a644c7771b5106aacfa11e6b7822417df7c70c4de4448acafc6498"
     },
     {
       "path": "best-for/working-with-files/index.html",
-      "sha256": "1b0997502646faf617561d0e460d555f7d8a8c52a2ea67627fc335ccf250eb9f"
+      "sha256": "d47011af0adc2907fb8659d0fbdec8033638cb6f3ed71d53ef85aea3da2f5b06"
     },
     {
       "path": "can/chatgpt/build-reusable-ai-workflows/index.html",
-      "sha256": "33b4b30d363b7658389af827c27c4966cd28aeadac11f2dddd5a7e1760f3d948"
+      "sha256": "4ffeb434075b2509ff66be974048d3dc97f97ddab222f024985c79162d29d16a"
     },
     {
       "path": "can/chatgpt/connect-to-external-systems/index.html",
-      "sha256": "3ec75b2fcde2b492dbbad90fe32aad6b074b4296ff3b073360e9f9d5d13e5694"
+      "sha256": "48535e34fb9c534f4732b18c2d1724ab3abe23014b3caecfd73dfed80a16ae14"
     },
     {
       "path": "can/chatgpt/do-multi-step-research/index.html",
-      "sha256": "6a1bc9054b551b2008be648a19e60ee9e8931edeb6d358c40f8182d6e7bccf50"
+      "sha256": "ef088e38299724753e51df4397b1f6b3b8db39ce533610e3c481408be1062d4b"
     },
     {
       "path": "can/chatgpt/generate-images/index.html",
-      "sha256": "a6b9ee944ba32ad3e17f59ff22bead2285d697958057404ab55b9f5001739fe4"
+      "sha256": "a9640d69d33b03c7bae15993d3e9bdf7913b7a21caf34a4863e03e5fed88cc84"
     },
     {
       "path": "can/chatgpt/generate-video/index.html",
-      "sha256": "181dbd2a1a57bd07309decb8a92b8b534afe1a26357b0e06af4ada287e5c0849"
+      "sha256": "0b5864b537885edabbbdfa2084cafcd3ce9a19004b06f2e9423141f5721d55e3"
     },
     {
       "path": "can/chatgpt/hear-audio-and-speech/index.html",
-      "sha256": "cb2cb88f85a9bde90ac4f8ccdcc797f171736eb4d6b0f089af69630cc2b53727"
+      "sha256": "64f870d5217ec6596a5a7cc4cbbf1d1d8bdf49ef19ad55c3a1980f7524e23c8b"
     },
     {
       "path": "can/chatgpt/make-and-edit-documents/index.html",
-      "sha256": "69bf801d2a8edd2928c39cacdcd07307e40b98e079bc94af17d10bea2e94517c"
+      "sha256": "667e12eea839b24e9ffd2962543d2b023f5a58912d389de0553dc7d93bc07c39"
     },
     {
       "path": "can/chatgpt/organize-work-in-projects/index.html",
-      "sha256": "6b53695bdfccbbfe1f6003232a747a1bb15f095e41f20e6bcc22ad45ed8f1086"
+      "sha256": "1a0bc2abf7621e0a8910f191b733240335ad7d856cc778537d4c3c2cecc82ae9"
     },
     {
       "path": "can/chatgpt/read-text-and-documents/index.html",
-      "sha256": "46daa6ab3dceb94e959c637994975d2145bb9fd27c70712a982245ceb88ac242"
+      "sha256": "3dd48a0661a03d61e9b7f65a4b80cee0bd63bbaf2191bf0637b9a81c2c9933bd"
     },
     {
       "path": "can/chatgpt/remember-context-over-time/index.html",
-      "sha256": "c8b384b8add989d94d0e3cc41a9c1c2ceb54eb7bc186a2a9b18d729e76608aa7"
+      "sha256": "bac9bd23cdff230c851f0c93330290c8172994b65f4078711b2d8d33a8ada72c"
     },
     {
       "path": "can/chatgpt/search-the-web/index.html",
-      "sha256": "60fd1efefea4b38ee3a3b610d9edceba4543b2df1eb79598f4d55994a0329073"
+      "sha256": "98e485078bca059ced22e4c72a7f1f3ffa23266ae4ed72c6dda54569b342b290"
     },
     {
       "path": "can/chatgpt/see-images-and-screens/index.html",
-      "sha256": "e9f1564ad908aedb69853b305c7c79dc44259656cfd2b1246763812fc040a70d"
+      "sha256": "aaa00dcf367747087684b6c61e72356fea174bc72604aa3f690ac755a7c9f3e4"
     },
     {
       "path": "can/chatgpt/speak-back-in-real-time/index.html",
-      "sha256": "bd33e03f2d6d6a7c27628722f29b769be02b7b093205039f96389fad51a9a39a"
+      "sha256": "f8f62e04ee4a42e5c152c421598fb830da9de796fe9eb97521e3573bf7a0bec7"
     },
     {
       "path": "can/chatgpt/take-actions-and-run-tools/index.html",
-      "sha256": "f6c8d82d9f205a83bf9e8d7377a01daf45eac13240d17731fa819d254c9bc37a"
+      "sha256": "d8b1002de197a08f180ab57ba3533bac87d8d1c04f91217dee50e3830666637e"
     },
     {
       "path": "can/chatgpt/use-files-i-provide/index.html",
-      "sha256": "34887a0f643a77bb43ca2a229c1666389041f055862e0c9469e071497a1a160a"
+      "sha256": "b21e1f3492521727ec823903133c5ce6b0f04f7cc42d356743fe97164cd1160e"
     },
     {
       "path": "can/chatgpt/use-it-on-my-surfaces/index.html",
-      "sha256": "be8efbac630115db06df6475144f246121d07763d91301961abaf2a7df8d29ff"
+      "sha256": "13c7663db309add8d089374e27b4b49012cad3bf98483d0be73bd438e3044b56"
     },
     {
       "path": "can/chatgpt/write-and-edit-code/index.html",
-      "sha256": "2e721391ea419fb5b0c3e74f8d222dc364cab86e2a7713e7846692337de6d0c0"
+      "sha256": "9fa62f991bb4b86ee96150b68598d153bac72b5c32518332a8a49ca80c2e9878"
     },
     {
       "path": "can/chatgpt/write-and-explain/index.html",
-      "sha256": "831e931fe37608d1e267532b4075efa7f50e009ed9dee0dea4257049a48ef563"
+      "sha256": "1cbe5b0ae1f3e1c17030e2640c87d2fec3b9c3f1dbf16035436e4c75895f81a7"
     },
     {
       "path": "can/claude/build-reusable-ai-workflows/index.html",
-      "sha256": "49d404602c1e9fa2e9408cddadd87870e00d41e413a1e204aa98416bc5227f3a"
+      "sha256": "8d578681182e5ae58ab202df93c0d3d085833351247d28408cb8c2a4b925ba65"
     },
     {
       "path": "can/claude/connect-to-external-systems/index.html",
-      "sha256": "8a2b71bfed44524af74f029d94d089e4f853aecc164c068a3a8b12f7fcfabd1d"
+      "sha256": "99c783449d4a8166bac78b11b9fc84aec9aca7682b3ed8b4726f4f9ece526b45"
     },
     {
       "path": "can/claude/do-multi-step-research/index.html",
-      "sha256": "d1ed5f9d19bc3359ef3dd6b395c535c3ddfd9d2ed7a0241a0f5cc2dc2c38086b"
+      "sha256": "cb2a51cb0360f0a5463fac0fc12b7eb27f4fb15a4a3451d70479edfc9622a5d8"
     },
     {
       "path": "can/claude/hear-audio-and-speech/index.html",
-      "sha256": "2a787cbd152711af5d6df385a996924af212569706fa4470f9d777d96d2f29bd"
+      "sha256": "00a44bfe8c92d91349e0f4f035d728f34728cb2226b0245ef4dea7d50d83b03a"
     },
     {
       "path": "can/claude/make-and-edit-documents/index.html",
-      "sha256": "0456eee335397360ee22be37f54b4248898ea2b1006a559ed26413703f0d1d0d"
+      "sha256": "27ce5e2dcacbd2ffdda3b048aa87da05f64cf0aceefee4b28d8159bc250a2428"
     },
     {
       "path": "can/claude/organize-work-in-projects/index.html",
-      "sha256": "cd724acfcf8e007d6c15424397465ab9de42b3d5ce7fce04d4a8ba8bb4c413e0"
+      "sha256": "a345d4240436f3ccc8ea154e2e809c9488cfed4383c549d54c07aebd7abd6880"
     },
     {
       "path": "can/claude/read-text-and-documents/index.html",
-      "sha256": "822be250f3bc03410944436fe3d8a2322d039b2fb6069cc40794bb7b3c7599ff"
+      "sha256": "16c0bc19f5ac7b91b1975dad3f0748fec59dd37454cc0dd9e38cd1e27659ddfa"
     },
     {
       "path": "can/claude/remember-context-over-time/index.html",
-      "sha256": "c53a21b2a1691dc42892b2f231025020fe2441fa929fff0bd738a347c58adc3b"
+      "sha256": "713d8476f65faff750ef47ed8bdc766f4397cb87ba84d7d1149549d84fcea3bd"
     },
     {
       "path": "can/claude/see-images-and-screens/index.html",
-      "sha256": "3af8943ac2f8aac360d2796535bfa3e738c92fa8666e6922cac9031e30d8a285"
+      "sha256": "5dcda7be9549fcc4fc38a8dbdc928926c0aa056480b287664fba9c906dc9daa3"
     },
     {
       "path": "can/claude/speak-back-in-real-time/index.html",
-      "sha256": "7a69e4c1b5f86096b96f54bcd7f38c85fa815aa646ffd52e78b9978d28933848"
+      "sha256": "56f708abbf7a313d47d925cb7092317fb9c6c7df63fc317e1c225dfe597b3b49"
     },
     {
       "path": "can/claude/take-actions-and-run-tools/index.html",
-      "sha256": "cfe66e5cdb535d6a4ca7205a1749ee65b5701734c890fc755ac40c80a2358b3f"
+      "sha256": "22da3a87db55897950b5e34882625b9f2b83bba895be939a0c2f5e8a559ba543"
     },
     {
       "path": "can/claude/use-files-i-provide/index.html",
-      "sha256": "b00793c0ebfe9b45cc03f807cf0cea331a2d7fdce15a6f4d651bb342ec1c6049"
+      "sha256": "0a1e49f014a6241732fe273b405fee954fca2a918afb10a95b19e11987336036"
     },
     {
       "path": "can/claude/use-it-on-my-surfaces/index.html",
-      "sha256": "c886d1e3ad3c301798c4ba8fd01ede67090dcdf71bfeaafa5dd00197dc7e60e3"
+      "sha256": "422a0400c7b0b933879ff86ca7395146e47ac02a88238b244041c58e90e783b9"
     },
     {
       "path": "can/claude/write-and-edit-code/index.html",
-      "sha256": "0b793c815df01eeb4565d6e4471acffb2eb7c747127b5b3d1919041f23ef9ec7"
+      "sha256": "068f7f22d10f0c38215af9276c8c12fd95ea4654cfc657642d7598f47aa0cac8"
     },
     {
       "path": "can/claude/write-and-explain/index.html",
-      "sha256": "d1f8a78ea2f0d038f8d94acc0a825accc2fb84da1aaf0b066f8dc23fb43a4f0c"
+      "sha256": "31ce3dc2ef13b931f500c52de59b4d541136ff565eff450fbf4e46aa982e058f"
     },
     {
       "path": "can/copilot/build-reusable-ai-workflows/index.html",
-      "sha256": "74e9f02a2eca56ada204b066204024c65d2f08dd55792b69d201717363093064"
+      "sha256": "da86968959e74a9d4aab539476771a9532f529865a3172070a75c2bb55d6995a"
     },
     {
       "path": "can/copilot/connect-to-external-systems/index.html",
-      "sha256": "c0a0f4d45b34168d9a0a05caf72a8ff9726203f18f2e0625eecf29d12cf70af6"
+      "sha256": "37541819fe7dffd9624fbf046c15002ebb701ffa2d6626822ee47e9d1ae43081"
     },
     {
       "path": "can/copilot/generate-images/index.html",
-      "sha256": "dd62b0909be9082c8589ec426a55acd869e2ea1e15f8edf023df64bc3c8a233f"
+      "sha256": "50a89e3f1e39a61be81d1eb7a50891ac9a59838112da1cf40fa3a98b8db9c041"
     },
     {
       "path": "can/copilot/hear-audio-and-speech/index.html",
-      "sha256": "ae5c04104255053bfc854e4e05b988d7cc57c3ed5512f4b6df66fd7109b4fa16"
+      "sha256": "7b06cf1a1d821441a88b290fe36cceba30d5ce2733775ca4b360d854cdfd0af6"
     },
     {
       "path": "can/copilot/make-and-edit-documents/index.html",
-      "sha256": "7828e1a55bd7269d344fafac936fc8f9f3fb56d6e33527d65f657719eb9bb88f"
+      "sha256": "e1ef30d161e9732d71e7ee3ce3417538dbda966435d5067f4373ea8647b9b0c0"
     },
     {
       "path": "can/copilot/read-text-and-documents/index.html",
-      "sha256": "1144b35140d696d40e0a8376997864a9194c67d97f0ce47de25ca918d0de41cc"
+      "sha256": "aad7d75ee92d3cf9ab2673c30ed5a5a257ac042e3be305d90a91d483fb25238a"
     },
     {
       "path": "can/copilot/see-images-and-screens/index.html",
-      "sha256": "1333320fecd0940dc6406c73e8a83a6609016e45f152438dbf7b7c4148344116"
+      "sha256": "0aa0be6897da9747a40f6ca1011c1d2fca57c6fba1b35158ee67541c2034b2d7"
     },
     {
       "path": "can/copilot/speak-back-in-real-time/index.html",
-      "sha256": "05a0f4cdb8c155fa728b56999da6c1f27dab874de189b991964d3aa5832eea13"
+      "sha256": "c9349e0c2263c56d4e205d1443fb3914932d417f93e4158bb91ebc559070f097"
     },
     {
       "path": "can/copilot/take-actions-and-run-tools/index.html",
-      "sha256": "a854105744bbfc8c53bd75a8962ac78f92e28f68037f89ce3b016d64e7c1ad35"
+      "sha256": "83bb1d262f89ce5ece8d15399281ad9f3465bfe574f35f1cb2280c5597f97c68"
     },
     {
       "path": "can/copilot/use-it-on-my-surfaces/index.html",
-      "sha256": "4a10a33c881fe177f42b53af35c8e79e97ae2238fe6692a5fb08df286a32fa83"
+      "sha256": "869697f5532aa4a6b871f2de5c0a9025062836c37c77ede6d83b1f599cbc519f"
     },
     {
       "path": "can/copilot/write-and-explain/index.html",
-      "sha256": "2b5d03e30a68015ee4ba2cca196bede3b49e159f163625abc3cd2f353bca45b4"
+      "sha256": "c41f3a2e0856fbcf47c4b3b92239bef8c787eb289c5de1f7e7a32b17df3a35ce"
     },
     {
       "path": "can/gemini/build-reusable-ai-workflows/index.html",
-      "sha256": "4d9b978613c7dc0ab04363627559b469612804876c86226bbaf6bca33e5b7eeb"
+      "sha256": "3df8273b057cb5bcc93e62364c906b5ea9a6a59142e52042884bce4e1c4d7242"
     },
     {
       "path": "can/gemini/connect-to-external-systems/index.html",
-      "sha256": "71d37bbe92dcd9b2fc3acc61c4b01f43f2929ce861d763b75e2dbc248506d973"
+      "sha256": "4e2ec9d18b68ad0c3f4080cdc03d4e11f80b6ad5f0e3c06aee67b5a7245a1197"
     },
     {
       "path": "can/gemini/do-multi-step-research/index.html",
-      "sha256": "1674903383dee4fe2548d55f580dea6c7a0f251f1fd4f55a7077452ae23ade3a"
+      "sha256": "b8a0257fc573ec896ce15fded64ca09af3cefe3fab1f82a5894c46d7eabfac6d"
     },
     {
       "path": "can/gemini/generate-images/index.html",
-      "sha256": "3c6a3c7f42b9ec7ee89d35ce11fe4cf9e8a530c9c15dbe744a494a470f3911e3"
+      "sha256": "a994e2188d1b392f176ffe5522913f9a2700116fd1bb653989257c823afbdb98"
     },
     {
       "path": "can/gemini/generate-video/index.html",
-      "sha256": "1ae092acafbedb686c5b15c36da2165bbfb6874a849253cbb389daa0eb0723e2"
+      "sha256": "800a7d87f3d47a668cf93b1395a712cc2d9f3ff23beb5f922c8ed67f47404aa0"
     },
     {
       "path": "can/gemini/hear-audio-and-speech/index.html",
-      "sha256": "d67534fb4d20743539e16065d4f333a60780680b088994de67624e381cc8db18"
+      "sha256": "4bdfa8d12402386ddbc586d8741b5a42d1b4126842a5af86fae378a510631bbd"
     },
     {
       "path": "can/gemini/make-and-edit-documents/index.html",
-      "sha256": "bec71cfb357bb5bf3589f729f01cccb267c79578fd0b5b04536ef119d8666b9d"
+      "sha256": "e182384c633a7b3e70806f270927c69faf2c316709276bfacf45df41fd6445e8"
     },
     {
       "path": "can/gemini/organize-work-in-projects/index.html",
-      "sha256": "991920ba15277fec5b45c84699fd99d44d300acaf8ada7affe744e6e55f7aa29"
+      "sha256": "0f626f1f4d6c2e16b8203c1a0fa56338448976381fd34406166bbfc795e77c3c"
     },
     {
       "path": "can/gemini/read-text-and-documents/index.html",
-      "sha256": "5c3329f423bc778f36df3c12c31256057df5ba812240a44203c206ce174ee8bb"
+      "sha256": "5bed72a2d7a62d907aee74acfe1dc438363e375ebd5ab3cb81b8b2ede4d329a4"
     },
     {
       "path": "can/gemini/remember-context-over-time/index.html",
-      "sha256": "7584656e6fa19bf7976bd46b1cd2e0aed4b077f3e87e0f16057da28d694242e4"
+      "sha256": "52cc1ad25a363067117212c1868dc2067d49c3127d9876f8c6b2b0e03b8881e7"
     },
     {
       "path": "can/gemini/search-the-web/index.html",
-      "sha256": "667b07d90aff1edb7e5574712fa57b68172debfa42a78b576ce2baf9bbf0c7cc"
+      "sha256": "3cb3fabe9fc61969daa2682348bb054a7ec171fb766e1f65fa2c99863fee5220"
     },
     {
       "path": "can/gemini/see-images-and-screens/index.html",
-      "sha256": "1360d472c603377334158be24ac24a89dadd371269ad124477961d5c66e62650"
+      "sha256": "53d2e09568013daff2a829e9429ebc06ea4eb62e229e9715524002aedf241fe1"
     },
     {
       "path": "can/gemini/speak-back-in-real-time/index.html",
-      "sha256": "5a3c1bd328381eb2d702da545202f0b11f1584d05740ae5dcc9abc01cb7d7859"
+      "sha256": "d481732c3f3fb06ccdb010c0c995a216127942ecdc06e1a5495efd15685e277c"
     },
     {
       "path": "can/gemini/take-actions-and-run-tools/index.html",
-      "sha256": "c1e8244cc01a30d18bde75d18587ab4b32b18357d1ea079a9a1ae7e6c8287acf"
+      "sha256": "ac30d952363a00cbc4e80b954e8c413815c0fcb8e7c5538cdc138111838c8a4b"
     },
     {
       "path": "can/gemini/use-files-i-provide/index.html",
-      "sha256": "b98ac371e10f7fc9dfa93a06ac71e26b0339e2f3a42fdcb3edf13955bf6f37f2"
+      "sha256": "ab0f2c61746d1445aa39dd428b968a3133f2c41dadc663c52a7905f325072352"
     },
     {
       "path": "can/gemini/use-it-on-my-surfaces/index.html",
-      "sha256": "470971860deda1d6f0cced2d74038c42d2e6bbd532116df2a827d058e83e248c"
+      "sha256": "a4c91da981150648a7bcc4cded38857722d976e189f6997855ab6dffc99b14f4"
     },
     {
       "path": "can/gemini/write-and-edit-code/index.html",
-      "sha256": "a292fdee67df64e31fc07be05928f3ba27a129f8e5c62f9dbf8f1dce5a9717b1"
+      "sha256": "46200500afcfce637246bbb08f60867bc6574fefb37950f3ab1dd785377014e5"
     },
     {
       "path": "can/gemini/write-and-explain/index.html",
-      "sha256": "a68d4bb3144a86fbb8388625e042b2897b122db6a9d0eb5e9b15700fa5534895"
+      "sha256": "201178ff92025bcdc214c041e9ff1a58948f731f1a2114e88945928cd000666e"
     },
     {
       "path": "can/grok/connect-to-external-systems/index.html",
-      "sha256": "069b9ea2a0061f41752aa173c6356540bf1eb31ff65fd5bba5251b48eb06de4f"
+      "sha256": "ff7ad9a9d88eef471a54770830c1b09f76fc47fed8c8d5d8f11e69e5bd0b5a91"
     },
     {
       "path": "can/grok/do-multi-step-research/index.html",
-      "sha256": "ee8373cee6f0a202b72120c4fbd96b8c523e20da9bf05207b7aaf2a661227386"
+      "sha256": "bd253b51d1c812db29dd715519c950d74d070ac6c99d810c2aa49f8f1d484947"
     },
     {
       "path": "can/grok/generate-images/index.html",
-      "sha256": "24000777e1a21bb637121f9188893a2560ca9d8482a454d29a08a22abe88d760"
+      "sha256": "0eef5e7d7a2ba34a4da2537d09e73171664d8d958b4e9690c6c83cceda6fc424"
     },
     {
       "path": "can/grok/generate-video/index.html",
-      "sha256": "1f4af11266b4529d6fcd30ae9879db5df62ffc502f304e70a9b49dd203b7ca9a"
+      "sha256": "fa62699308d262691bb6b1de9d11bde5dc97ddbc64f0d4bbaa64d9cc7d5c6f8b"
     },
     {
       "path": "can/grok/hear-audio-and-speech/index.html",
-      "sha256": "0a35c441e71240a733474d1628a6cbe2a87ff3f123f91f43359f5e2c92018fe8"
+      "sha256": "dd35f74d9f5edaa0c5e8735d99a7508c53f37c0c524968c70b0675f1f15341db"
     },
     {
       "path": "can/grok/make-and-edit-documents/index.html",
-      "sha256": "e8fc15c0c75e44b001b368e5c0c31723cd9a42b1893e05c7b98f732170990532"
+      "sha256": "29a932d414d1f107ca675da7bdbce7c2c0a95e9261cf32dfbdc46b196a282243"
     },
     {
       "path": "can/grok/remember-context-over-time/index.html",
-      "sha256": "dbf4f8faf1a33c7ce8be1898a92eec72560fbd2d44ec4ddcf985d66d8b2d18e0"
+      "sha256": "faa0f9ea64aa14a6e634861e6e6b2da8f1e1147acf464355ea900b809b9ba3a6"
     },
     {
       "path": "can/grok/search-the-web/index.html",
-      "sha256": "6a727ddd531ab242694499188a058bf12a8aa95fe144a688ed22ecaaa2436ec6"
+      "sha256": "36c141ecea982e20e909e1809515d7a3d4231b78437976e898554b4f77ca4e2b"
     },
     {
       "path": "can/grok/see-images-and-screens/index.html",
-      "sha256": "7f32ab56102052fc0382d82886336a422d2070e00282937c4343e2a121cccf2d"
+      "sha256": "39c43cb9817c2496b3202c9f15067311c4207aa72559c0b7ea4e6769fc6bd363"
     },
     {
       "path": "can/grok/speak-back-in-real-time/index.html",
-      "sha256": "c6b183e14b9041ba86790be5aef847de377448eaa1f948bb5cfbc8b63cf5dcdc"
+      "sha256": "9e41231ffb1233d94b7fc72b7f9d716df55967a54bbda5967de9a4b3a035c6da"
     },
     {
       "path": "can/grok/use-it-on-my-surfaces/index.html",
-      "sha256": "fa8999ddbc40c038a7d830a1c726680001a89f9b435d4860793d932374f71aaa"
+      "sha256": "734da42bc3734d73261c5d4e21313b974c7c35576fce971a9da8355b269f763a"
     },
     {
       "path": "can/grok/write-and-edit-code/index.html",
-      "sha256": "d069a126006fe6ebd02bab350401f052f77036322565372ff2a64cc2f3f160bb"
+      "sha256": "78022549d55b6766cccc55979f922dc67a199609a3da063a8b4c3c4f697a704c"
     },
     {
       "path": "can/grok/write-and-explain/index.html",
-      "sha256": "62d95807a8567fe28c8ab56a5d6877015893f9e72cbc30c470541de568f53189"
+      "sha256": "3105f7473f528b5b8b791b76506be4538e44aafebd1bc9857cb94cf30886ffe3"
     },
     {
       "path": "can/meta-ai/build-reusable-ai-workflows/index.html",
-      "sha256": "98849be96a072062cc4047499fffac3958cdbc3b4f55626b66614cca58a731b6"
+      "sha256": "9ee3a219a3774e7b22714f07e02d51f310867f0827427bae3a277f4804acda4d"
     },
     {
       "path": "can/meta-ai/connect-to-external-systems/index.html",
-      "sha256": "1ef4d52430e4141737994eaef152f9ad6263d4c254944c9837ec510e3d8cfb78"
+      "sha256": "9e111bcf7a7c3db80b895720e4ceb2fafce44bfe612d1db085df924e9e1fd6ea"
     },
     {
       "path": "can/meta-ai/do-multi-step-research/index.html",
-      "sha256": "84c665ff4494aa4559d3659a4a0e0c90ac7c5a6f49e08493da628d4d491f8555"
+      "sha256": "f911b187bc5c1a24822c128bdfe34afbf892ba12d152d0031927376ae5734a89"
     },
     {
       "path": "can/meta-ai/generate-images/index.html",
-      "sha256": "59798ae3fc16eeb7ac3e977092009422c027ec61faf40a30881a8de326f51791"
+      "sha256": "f231b9d2eedeb8575afd1a409039d4c37688642e4d450a8b1f3eb11ad2549d1e"
     },
     {
       "path": "can/meta-ai/generate-video/index.html",
-      "sha256": "9c090fd940da221f2d137597a2fcd084649975b7f7000d6720b94aac8cc180ee"
+      "sha256": "51265b1c928817d53df0cd6e2b68a78409cb09ce14d7f7ad5ab2ba55b249a5d1"
     },
     {
       "path": "can/meta-ai/hear-audio-and-speech/index.html",
-      "sha256": "5187fbc9883abd682a3af399ecea3ed621e44656be54c167d6767de79e587518"
+      "sha256": "c40f979f4913d37cf5194c5a8f751a32654aa586ad4aa3d2ef82b453af29aba0"
     },
     {
       "path": "can/meta-ai/make-and-edit-documents/index.html",
-      "sha256": "3a718e49aa43c0ab6583e69ddca2523e98b4b7137d79d9d08f4e6c3996249a57"
+      "sha256": "25d0ad28988a45c55eea5ec5534460b233172e8ad8825866f6d1c89c038a1545"
     },
     {
       "path": "can/meta-ai/read-text-and-documents/index.html",
-      "sha256": "31aa04ef8d3872ed078ca7a22f4e91a8b8b9859b325fe78519bff96c90a906d2"
+      "sha256": "ba2d7c17652e8e1c8459e8e0b91428c1db614df164d9b3e18cef4aba810eb98e"
     },
     {
       "path": "can/meta-ai/remember-context-over-time/index.html",
-      "sha256": "3b55badc5dd7ac50a3f11256e3d4d40e1b90fa2002d7c491ea3ef55d4b311bbf"
+      "sha256": "2eeac05acc67ca18e89292e90442c640208ef751d1153e7af0675aecd25fae09"
     },
     {
       "path": "can/meta-ai/search-the-web/index.html",
-      "sha256": "233b6aee15b6cc47e5fc7d5f715c84f2afabc0eb4843abbdd6138a33b5094a69"
+      "sha256": "95ea295e33965cfdd86fdbd1561a4330e23513cb00175b9ac66786c0dc1b6d59"
     },
     {
       "path": "can/meta-ai/see-images-and-screens/index.html",
-      "sha256": "e3ff5e923b2f4c9c9d9dd534c29c3d4a696af242cdf80afb35b82b04b1043bdb"
+      "sha256": "f1a75a4bd3bb5996ecc97882a84313b85953a766d19851a4e94a1d7f6508dd9c"
     },
     {
       "path": "can/meta-ai/speak-back-in-real-time/index.html",
-      "sha256": "e3923c72ebdef1c64aeac483c5042ba00987c60af26aae34f26dc52e51cb2ea0"
+      "sha256": "f8de6358563b59eb9bbfd560af9202d8edd6a86e31b883092fab7ee7c4ea9501"
     },
     {
       "path": "can/meta-ai/take-actions-and-run-tools/index.html",
-      "sha256": "5fad211fef09095342deb9b8754072a8d6eac2ee4f819a798939563f07ca46c8"
+      "sha256": "88cbaf1d694de48523eaa5a330056c878a6ceb3c743f8ecfa59d525de6143605"
     },
     {
       "path": "can/meta-ai/use-files-i-provide/index.html",
-      "sha256": "53477e8822a6687c278c22c379e358e31e1a8052c7454461783e58f5fed4d484"
+      "sha256": "42cbc3ba93da6d96f8930212e84dd397b3d15fbfa1d9f7515915297494bb57fb"
     },
     {
       "path": "can/meta-ai/use-it-on-my-surfaces/index.html",
-      "sha256": "b7d94f1359a4e54fa3139c8e20d470e08500026663ec445252b6ce866e47f72b"
+      "sha256": "8aac9eb080af0d7828a49d72521ccf7791d256a84a3d007cd41f1e5b7a5aa5c8"
     },
     {
       "path": "can/meta-ai/write-and-edit-code/index.html",
-      "sha256": "1ec08718a527e3b28103a45b3e9e417c7d6740723234b04f23f05ce436af2342"
+      "sha256": "bfc81b330afbc40635b5b7668dc1f74d65c6491927f47d911ddccba2196c5b12"
     },
     {
       "path": "can/meta-ai/write-and-explain/index.html",
-      "sha256": "defaafcd3dbfdc10d8c3fb21a522f326a3a0042636a9160d261270cf69754558"
+      "sha256": "4b255db39d7e9188c3c23e219449ac6e8256efe559364f295b220104da4bafb6"
     },
     {
       "path": "can/perplexity/connect-to-external-systems/index.html",
-      "sha256": "05d9a1cbef793856b651fb43400015cdb5107e6da19b04b14a50e3d95d20b614"
+      "sha256": "802874bd3b4f17d0e19ee5cc9b728c91f1b05c7d399460256ec9496b4f98e8d7"
     },
     {
       "path": "can/perplexity/do-multi-step-research/index.html",
-      "sha256": "bc7bdd5ae9593576acb8de4bd1ec8b840a57845de912e90c660f925f35aa31e9"
+      "sha256": "1816e3dde07da63759e15a0e9ee136e023bff71a40eed2e03435999b1ed43aea"
     },
     {
       "path": "can/perplexity/hear-audio-and-speech/index.html",
-      "sha256": "ac6319fd9e7558ea561d6c359d82311b83b9fe67fab5872c5d31f76fecb482bd"
+      "sha256": "0a69eaaf8a864df48636bb67ed3f89cadd0bc5035e09490c2bf03ba938ce6f0f"
     },
     {
       "path": "can/perplexity/make-and-edit-documents/index.html",
-      "sha256": "45c802409a15a47295a49ce41fbb4fa9f564740dc580fa8070870598fab648a7"
+      "sha256": "5ba401add62accbd0d7753a785efbf8b9cd5af654cd47e9155809a4416b26528"
     },
     {
       "path": "can/perplexity/organize-work-in-projects/index.html",
-      "sha256": "2d1649c093b4660b27f22d4bbc44b40bab1bc2ebc40a49b840b92e383143824a"
+      "sha256": "003b3bd766aa43c236e1b428885065a585d46c8adb8313f9355aefe9991b1d81"
     },
     {
       "path": "can/perplexity/read-text-and-documents/index.html",
-      "sha256": "1d217688bbb0045a10d87d8eef7e8d56de3e904191760cd309203264c866f58c"
+      "sha256": "93d5319aa3f9095af2c299214c395f5573cee3a813e8337f2054bfd78069003b"
     },
     {
       "path": "can/perplexity/search-the-web/index.html",
-      "sha256": "902f67f0c95a91850d569674ef13d41535468004757bb065cee6f9e3d6add340"
+      "sha256": "38f3c3c8b2cc31bd93f057746896d2680380a1b63940590fb7202f61e5e3e98d"
     },
     {
       "path": "can/perplexity/speak-back-in-real-time/index.html",
-      "sha256": "1cbf73a0ff028e828f8dfa4e283714555efbbc67ded3b77e036cf23e937d114c"
+      "sha256": "996da5fd2805d562bc6cc962f2557c185419868a61c708f5e45092e03a6b449d"
     },
     {
       "path": "can/perplexity/take-actions-and-run-tools/index.html",
-      "sha256": "219c97c0d1e936a478650d25939badafe5e8df878c81ab06a6e4cdf25039c3e3"
+      "sha256": "673773ffdb11b65114f341f639c8b0e82672852d19392196966bff49a353fbe2"
     },
     {
       "path": "can/perplexity/use-files-i-provide/index.html",
-      "sha256": "11206b2caf0beddefc66925fbb30ca0113c2a5303e8ec1f47cb3a33fc84c4512"
+      "sha256": "4f3901a9bfb39764514b81153031dc05594322661034355b29fa1b2627d305f6"
     },
     {
       "path": "can/perplexity/use-it-on-my-surfaces/index.html",
-      "sha256": "f0519a20177898cd90bef03cc9db87cbdf9dc49c0515e8bbf1508c9aac85df92"
+      "sha256": "f47a7d52b9d683b3f325549d0fa773cf41d675a59527b7b4dd57ade5ac2e06d6"
     },
     {
       "path": "can/perplexity/write-and-explain/index.html",
-      "sha256": "5a9fd260a67dbed9f9b65857573735fff8a75486bab50af4fcad00f0196a5f25"
+      "sha256": "141f185420dfbb500c71ccaa39a7c8e18e9bd7f1a95f1076bf45662680a52d8b"
     },
     {
       "path": "capabilities.html",
-      "sha256": "ccd3b0d196602b97298f18860bb5f5e41a4a6d0bdf557ed1c3710fdc1f7a8c5a"
+      "sha256": "95d5e04f6bbd451631495ece9fbb42041d84f85666f7e6c931df7f16f0702265"
     },
     {
       "path": "capability/build-reusable-ai-workflows/index.html",
-      "sha256": "80e8121ed9d371e9bad661f626920f6a45b5972f077a2abf68d92a2819905d35"
+      "sha256": "fffb623737f5d49c1935aec0e4ea60ce2fed9581c2105efd7eab1a1b15445b83"
     },
     {
       "path": "capability/connect-to-external-systems/index.html",
-      "sha256": "7dc5010f39fc4e34d8a1ed3fc9dec90b52a71885aca228fb52fafeb783c6231c"
+      "sha256": "019fbbccd7422fe4ec71da8753aa7d27c09657137e2547bcd988dc0da198a8ca"
     },
     {
       "path": "capability/do-multi-step-research/index.html",
-      "sha256": "0b711617849700cc22dd74d758910b266fa9cb025be405ac093ba46322500d6e"
+      "sha256": "54e5db2fb1296d307664d663925517fc4805b02682192992d87de8423da55fe9"
     },
     {
       "path": "capability/generate-images/index.html",
-      "sha256": "33b2c5b74113a9c77e329bcae7ef8a84a77a41ca9e2508f619ed8691b3cbeaa4"
+      "sha256": "6e14c641f34efc847bc477e7f9d96d109848c75b478cef987928af07d70f4371"
     },
     {
       "path": "capability/generate-video/index.html",
-      "sha256": "11705cb562611f810335b504dbb9f20b346d71ad21878c0dc78b22282e8819cf"
+      "sha256": "afc3d1886bcb04a759295f8010e005b6f4e7f569a2910d896b940b2586e35c15"
     },
     {
       "path": "capability/hear-audio-and-speech/index.html",
-      "sha256": "3e319b8838ed494c7d8be236a3b4dc38b2f7cea9f9bba5260552b48b6a625d16"
+      "sha256": "55b70df09bbf3621e7a0969d75c885220d740938e08067e0f819484c90e8af6c"
     },
     {
       "path": "capability/make-and-edit-documents/index.html",
-      "sha256": "1e36f6f461e572b8b4eff575d48228a06926532f52f60a89b0eedd656d53ccc3"
+      "sha256": "2cc660fe8fea7bfef8912768077144075b9f853539783777a4840cdf7b1e8c76"
     },
     {
       "path": "capability/organize-work-in-projects/index.html",
-      "sha256": "1a466f6f752828088ed05edfaa793b82fd5a1e0bc1dcb84dbda312180d82c69e"
+      "sha256": "f3bb924bff6a67114a97eb2ac9b3702443fc32a349aadebf51144985c6d78c7c"
     },
     {
       "path": "capability/read-text-and-documents/index.html",
-      "sha256": "31de946e35160c841b624be73bfbd2c0861e4fe993642e72f3531869ec889243"
+      "sha256": "1294bf64bd76d6aee6943743667aea351b48e5a0788dccfed56baf8993bbbeb0"
     },
     {
       "path": "capability/remember-context-over-time/index.html",
-      "sha256": "c9e661cbf049d4c3184535b46855af8812c445e131d7e67f8eb6de11de16d4c0"
+      "sha256": "ea205b17a6c290edfa17b4bfef032a86542ea6da6cb082f05006ee691011bef4"
     },
     {
       "path": "capability/search-the-web/index.html",
-      "sha256": "b2aa7a6dcf17f63527409a1925cbd479eb8e6c59606e19a82dbc04ce90d9ab42"
+      "sha256": "523fb0ccc1241c3e052c52fe0528b1a0b6b3ad1f7868b77ecc7ddb8b29ef0e1c"
     },
     {
       "path": "capability/see-images-and-screens/index.html",
-      "sha256": "990e17e6a2ab005c33d32d60323e5dc052af9370377679e4fc6290b396613a7c"
+      "sha256": "3fc66089e74411886cdb383be0922c48be61b5fb785bde187181cfdf09ac67ff"
     },
     {
       "path": "capability/speak-back-in-real-time/index.html",
-      "sha256": "e0c0cc55d60cae449466d871fee34cd2691c4dd594dd4c216cc9f044490bbe2d"
+      "sha256": "a0962acb53a6f3e698b162d988993afa770bc8a1fa654f749721bebf35aa4b98"
     },
     {
       "path": "capability/take-actions-and-run-tools/index.html",
-      "sha256": "f16fcf83876cef07caae3aa6564585aeacca64aa6c782157dd22ce8101f541f6"
+      "sha256": "fa9f08154dffedb40e1a90edff9e292176cd829c4383a19c714fd12a643f44a6"
     },
     {
       "path": "capability/use-files-i-provide/index.html",
-      "sha256": "0c27035c795a05b02ce05a3f4fefaa2e4c462feee7e50019c078c69927a02cc8"
+      "sha256": "47b86e7dd129f99a20ff19870071e1d31b198642e5464f32a8964be16101a012"
     },
     {
       "path": "capability/use-it-on-my-surfaces/index.html",
-      "sha256": "7c20a45662ae43d956ee9082afc24ebec3470db45f05d6a5518eb7321a0001be"
+      "sha256": "8f5b0e67366917c21e75ecf751b0ce041b0c83059ba4b4bdb142fc74ea994f22"
     },
     {
       "path": "capability/write-and-edit-code/index.html",
-      "sha256": "fae35a231ae99febd768e69a0ccf0fd0f70aa2aac93dd5f51722e1da25658563"
+      "sha256": "3db27753b2b8fcc7b1501a157832f3a6f9f3fea977d8828d882ba327abf9b3f3"
     },
     {
       "path": "capability/write-and-explain/index.html",
-      "sha256": "d338e446300e967bee5014f23d6787619da6719a3b0673c51c50e5d25e35acc8"
+      "sha256": "cce00d06000de91ae2cb12789acbf4fc4f0078677d402bfcaa1f8bc75ef7af7b"
     },
     {
       "path": "changes/chatgpt/index.html",
-      "sha256": "ff272dced7ce6034764b76c0f280b42b4c7c726768248ab93f3a09e14b30b552"
+      "sha256": "575c2f086212887873abfc4a29ca4d3f248ac2f9a4bc60be940668e98c4839b8"
     },
     {
       "path": "changes/claude/index.html",
-      "sha256": "1ec025cab3f58543a29d4a1b5f29a1e935d5d3a44100b9320ae7480c02a1f6d9"
+      "sha256": "bcb6bcf702886ce88226294207973d4e8fe3b2062399c64bc376f1ace5bed589"
     },
     {
       "path": "changes/copilot/index.html",
-      "sha256": "3860dc7e676642826bf9859c11d922abb53df3412938717eb50802de56f11ef4"
+      "sha256": "f670fbec76993294b7157832e4f9fa1a90cb2080444552039b3be6e8e80a70fd"
     },
     {
       "path": "changes/gemini/index.html",
-      "sha256": "a1c0b7ccfc267fd0fa4b52fe80bc57bd3be469535b902de49268dbd274c7042e"
+      "sha256": "59921b188319a3e811e4b85021a3d672606afab2ebeac8d1b30371f1b95b93a5"
     },
     {
       "path": "changes/grok/index.html",
-      "sha256": "a5fd97365eb567c5851b34aeb554948a74fc5f58afb510d87308a059f13e6899"
+      "sha256": "3a59e2fa7d4e56494aba995a7f12c1829fc70d7494f666b8e380bdfdec09582b"
     },
     {
       "path": "changes/index.html",
-      "sha256": "83bbfd7d7749a27b3faa5605a17a139ef46052dd76c0711ffc96e3ec29ec7f83"
+      "sha256": "4f0bfb9a996bc2875e89b38480fdeb3d6bc552d45e19894c1cfec850568dbe03"
     },
     {
       "path": "changes/perplexity/index.html",
-      "sha256": "990b2fc204abbce75b85f32c261a0f5a025ee9b191723959c82d856c8fd3633d"
+      "sha256": "17c928bb672aba2c72e63fd17162a8e80399d39a54db7f603eedaecd4ab41c4a"
     },
     {
       "path": "CNAME",
@@ -678,123 +678,123 @@
     },
     {
       "path": "compare.html",
-      "sha256": "a642d259295a55a98c198c0854ca53efa5e17a0c34782fdf7087d5ff0f0c71bb"
+      "sha256": "a6dff7f96c9903111e15694e6ea7ba4a13bea7616062cd75952fa4ae2698da61"
     },
     {
       "path": "compare/chatgpt-vs-claude/index.html",
-      "sha256": "e847bb83c2a6dbd6a7c7c0512d303393e34858e23db1efac7de3d85286b6b451"
+      "sha256": "ad5b119e4140bc3b77e7c01a527e1ace4403d480e83defbfaa26a38d6333dbe0"
     },
     {
       "path": "compare/chatgpt-vs-copilot/index.html",
-      "sha256": "dc92b838e6aec6e2007750519789b0cb69df29e0a6c882fb95146c6a4481a0c3"
+      "sha256": "82fcb2822505b8b21b97df5e5222c8006b2982863a9af394334962f30521dd62"
     },
     {
       "path": "compare/chatgpt-vs-gemini/index.html",
-      "sha256": "f9c3b6565fb4d9a178c2039c54736b6f36e21d6440395aad4bd5e624d5876a87"
+      "sha256": "87e02c4b38f20d0eed0b9518fb68e704773c1de332d2cf37097fcf7dcd20ec88"
     },
     {
       "path": "compare/chatgpt-vs-grok/index.html",
-      "sha256": "f19e78f800b98809b7a62700076f1e92ac2b63f326f1ac45de108b50691b95ee"
+      "sha256": "3731d38fded0eaa4ec21fc2cd539fdc700d68fd83f8db221976f94a93dac277c"
     },
     {
       "path": "compare/chatgpt-vs-meta-ai/index.html",
-      "sha256": "8cd17cb6af57fac309590ea76f1ae7d3c7c79bcee304b73a8382bdcbf5ab7c7d"
+      "sha256": "088fe77bbd482f90197759045c1962022eb417536737cb7310fe0a73bef945fd"
     },
     {
       "path": "compare/chatgpt-vs-perplexity/index.html",
-      "sha256": "07125205607e180d5101857483548715a32ef705b849e364a42f353b3503809f"
+      "sha256": "52e76d3595acac64ce8ea12ed34ba511c81e66fb6f9257775d9a3251fb9853cd"
     },
     {
       "path": "compare/claude-vs-copilot/index.html",
-      "sha256": "e35d5bfc4ad09598a28668b685be296848c4b22812872270d1bf4418e9bd6a7d"
+      "sha256": "a34c48c6674a0f77b78dfd60989e776ffafaeab53951470044c6c76ff6328c28"
     },
     {
       "path": "compare/claude-vs-gemini/index.html",
-      "sha256": "41d50a6dc7f5efa9b706fcb3007105092e214305623b0eab017187344ec981d3"
+      "sha256": "03a346000678974e88b28f5e87479a717309b35ac14cd67f0c87f7e44de1bacf"
     },
     {
       "path": "compare/claude-vs-grok/index.html",
-      "sha256": "dc5afa1e7fe4f8e411cfd36948ae5ca41d345f57b8281732c5f60617ce6fe1af"
+      "sha256": "6d935daf02743cc3b595f25c06c4fc58173bb0336ddcae544e3eba9ee5642853"
     },
     {
       "path": "compare/claude-vs-meta-ai/index.html",
-      "sha256": "792824d1d55eb1088ccc5267a863e23e5bd72aa8d6b61d1e6f50a81902e69bf8"
+      "sha256": "88b7f22fd0bf1fd86852e2d876265cff179717d44f1856c97f1e984eb0b1209e"
     },
     {
       "path": "compare/claude-vs-perplexity/index.html",
-      "sha256": "6f9a0f70045d60111739bd3fdc8bf2ce1d122935bf97ce60de57c8d4ead894f1"
+      "sha256": "7a67a6b3be52b9698d55722493deae4dbbd104a38b164192f7f690a4269a3099"
     },
     {
       "path": "compare/copilot-vs-gemini/index.html",
-      "sha256": "25247c7bea6d8fe86c07a8a1d431b2c6739ac25ccd98eee12c2cbc2bda632d3a"
+      "sha256": "286d344e7a844fa08d20116e0cbafa471464db3036de5161d3e51e6ff63b2f36"
     },
     {
       "path": "compare/copilot-vs-grok/index.html",
-      "sha256": "2c77e7593363ee029d2cf3845ba6f69cb959e9da09d80220b0ed5d6fe73cf127"
+      "sha256": "a70c8b891191e8085146b9303a4fb8df0fb95be17b181a4711e1310047737370"
     },
     {
       "path": "compare/copilot-vs-meta-ai/index.html",
-      "sha256": "065605e0fbad4d262ddd364a2cf4fa8247e3991977ee5086bb940a65bdd1b393"
+      "sha256": "6fbeaaf03a5ab4a1f5dd8a54c606c932290ab679531b1f2062f62880dce3343e"
     },
     {
       "path": "compare/copilot-vs-perplexity/index.html",
-      "sha256": "cda2a954e9f04602895087c44edcf8dc6da8d9153a2ac2c1cdee2fded1fd903d"
+      "sha256": "ed1bf64044ab02451098dbaec78c5303820aa6f9e9138751db4ebcf0e70141e3"
     },
     {
       "path": "compare/gemini-vs-grok/index.html",
-      "sha256": "56dc68243359d3724dd10d8a0a5d90d2f15ffa17300006113f40a98cdfa1c336"
+      "sha256": "95bf645c40b1abef9def0bbaa0cfb7c76644a25a2b457393827540b9d0c24434"
     },
     {
       "path": "compare/gemini-vs-meta-ai/index.html",
-      "sha256": "4eaa5a526651bfe759e6e79d1f0fbd016e248c319092830935da6183c6a5579d"
+      "sha256": "4296fa2ebe8ac4e560f91555a6542eee8c33722a8207b9cf0233369ffdafa4d4"
     },
     {
       "path": "compare/gemini-vs-perplexity/index.html",
-      "sha256": "91de8d1e13e20150377e3285203486568047e9c7407409755e308ca22acb3e02"
+      "sha256": "8a81feace536bb1f8a42d0d464531adddecc717a80ba6389157eb5091b54bbf4"
     },
     {
       "path": "compare/grok-vs-meta-ai/index.html",
-      "sha256": "0f6c3ac9aed82b46d5f604a62529c7bdbdd6c55330d82b681b4289bc43d231e0"
+      "sha256": "57af0e1b40cf588d6f53c000ab8d974b5e910298d045e5862b1705d20e33e711"
     },
     {
       "path": "compare/grok-vs-perplexity/index.html",
-      "sha256": "bd94ee3249b892097db8ee46c9c6e1adc34ecee1c0d197313dd2f1532d705221"
+      "sha256": "fdf2256b2388e4e96624c04ebb74507b051e6bce417801aafd19ccaabc86cace"
     },
     {
       "path": "compare/meta-ai-vs-perplexity/index.html",
-      "sha256": "da5f9b159bb40e5e8ef2324e4f828be6910f47cf0c0e6f20b169729455dfe295"
+      "sha256": "695374a5da44e6b3913dc6ca9edb8a3d0bdc1bfbf4a0f56deb5a1744ec4a13a6"
     },
     {
       "path": "constraints.html",
-      "sha256": "d2983d66d524a30d906d2624c4cd82f286f49d23a082cb492f818f0b0ceafd1a"
+      "sha256": "7ccab27c03889efdbc0dc54a23a77e1c60a49a89351df3a246bc4983966e7cf0"
     },
     {
       "path": "coverage/agent-tools/index.html",
-      "sha256": "f5b7a0bc918f69196caa8d38e0825d577499adcb9900fdc218a7a700c5a67363"
+      "sha256": "6015fa3846e84811a1f162c810108efaf61ae073fe7c179aee497c3af161b8a1"
     },
     {
       "path": "coverage/coding-tools/index.html",
-      "sha256": "bbde0a367dae2bab7a7ccd61371c755e608e3e08571f9c42582d62b1b1ee61a2"
+      "sha256": "055b095e8c23fe0a8f46d5de8e74624a7d512dee313079edb62105fe23995119"
     },
     {
       "path": "coverage/free-tools/index.html",
-      "sha256": "b381dd64308f086a2d05e3f5359bbdb96164f1cd507fdbf0c4258a265df8a16b"
+      "sha256": "631b62a64610af6c91552dae4d0d447b2a33062a223894fec81515198e708812"
     },
     {
       "path": "coverage/image-tools/index.html",
-      "sha256": "e5b5e115f10038b4df323163d34c5d82989aca403b839dd2891c7f193293f248"
+      "sha256": "adc39bb9b58dae507f97425ff815a6ad2892c1584003ea4a9c1e2447007dcc13"
     },
     {
       "path": "coverage/research-tools/index.html",
-      "sha256": "3bfb4ca71fe16e5d9c39908cc9202592100d3a56ba5449edac225d49349eb575"
+      "sha256": "3f79c150dac906ff1a1521d2d719fe411f26c5c998a180cfa8b6609cb1bc2899"
     },
     {
       "path": "coverage/voice-tools/index.html",
-      "sha256": "7b9105ecf63766dc0c3134052aac1728c6bb9a838d7a18bdc538495a8f2cdba1"
+      "sha256": "4a96a194ddb82aaad732080627ec4f062868ae163c94053b65bb1e295fd7bb1b"
     },
     {
       "path": "definitions.html",
-      "sha256": "336cfe42a6f5deb45421a56fae3e1545d1ae207ee5fca66007af68c73b30488e"
+      "sha256": "4f6cfd080adf3a9b5f41c5866f924268ce5d2c67abcca682709454d07579a30a"
     },
     {
       "path": "imgs/legacy-poster.jpg",
@@ -806,23 +806,23 @@
     },
     {
       "path": "implementations.html",
-      "sha256": "ed7261fbb7bc234658f182316e503f1b8b953daf0627b4c71d5c5acc380d2a07"
+      "sha256": "5d6f1016725625fd0f3e73da650783b457318915d72dd40b44c36d7a4f23be12"
     },
     {
       "path": "index.html",
-      "sha256": "2f3136ec717ee91154544686b0990f5e970fbcd8da0629859088f53fa9701bb5"
+      "sha256": "9ffbf0b493757e0e7c971f05423aec36aeba89a84b8b4cceec67dab29f88b509"
     },
     {
       "path": "index.xml",
-      "sha256": "93df172d25d1a59205ed783e78dc95a1b8dd6370a3a6dd343bef0304bd27357f"
+      "sha256": "cd409cd530c17bb52c348c81f14384d21cfe7d24270839c96e80e7bb5560b539"
     },
     {
       "path": "llms.txt",
-      "sha256": "e88874854c2e5af0069b6bb12a0e63fad0457a95c1426dba052e25ecb2cbcc78"
+      "sha256": "deb5dda794164116d075f8a71a8ad1c04c0492c0756e3f7ff125a76330a0ab66"
     },
     {
       "path": "pattern.html",
-      "sha256": "20620873b57954081a552febe91dda6539a631888cece952a62a069c233b30e6"
+      "sha256": "cb9f6c806f8be5cf96bbdd949b2ff04abc3511c6718c9f455a9ba21c39f1cc2f"
     },
     {
       "path": "robots.txt",
@@ -838,7 +838,7 @@
     },
     {
       "path": "timeline.html",
-      "sha256": "4e6055edffdb627859bf534f0ef887f70ec11b57feb9fb09453089032d757e63"
+      "sha256": "2f98102b92a981eb5016ecf5a9af39acfe8e3f3ad3a3be883a7ba88e83c3f9e8"
     }
   ]
 }
