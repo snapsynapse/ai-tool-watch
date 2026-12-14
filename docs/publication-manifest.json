@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "source_revision": "5fb24c3a3ba58cee92beb4ed970f997601514819",
-  "reviewed_input_sha256": "982bd99b4c9b77d40e5c9505043ae3970cb4a7816060b17199f643fd3f66513e",
-  "artifact_sha256": "8f875ac28083a004097eab00feebf608260040280bc0412fc3e961372c4f4528",
+  "source_revision": "e36ef80dd523614413a2f27e85aaf3605fde179b",
+  "reviewed_input_sha256": "4334571295f1c0c862228bae8b86136e944fdc61b20d51ef7b768a5113881d1f",
+  "artifact_sha256": "490ee9808dd27fded6a8d2f24d9245a9e839ae558543242665a9e23f7ccaf4fa",
   "files": [
     {
       "path": ".nojekyll",
@@ -18,55 +18,55 @@
     },
     {
       "path": "about.html",
-      "sha256": "83646ee33394d4c1e75717e9b4af820137c367d38540cccfeb0410bf051467df"
+      "sha256": "d519161bd844fc41bcff5353ee1963d8e95c06f448965435a310f63470f66d08"
     },
     {
       "path": "agents.json",
-      "sha256": "331c295286f56b98bb7a44b154916b4b6c7e782b87c776bfc1792577d56802b6"
+      "sha256": "19a625339160ea3e97cfdacb43940762b3d9612fc1fa5e3c4752026ec5a6f743"
     },
     {
       "path": "api/v1/archive.json",
-      "sha256": "3c2af43dd5488e9b798aba49d7c221afd02528b5c538120b11cf8f091872eaef"
+      "sha256": "f95ca914e5ea5e0e2446815b8366f504a46d15da8d00fb729b670f841279fd10"
     },
     {
       "path": "api/v1/capabilities.json",
-      "sha256": "44bc1b5b21d22f10e08eb9550fa59a5163867b0b7b410895ff9e398c3c9ac68c"
+      "sha256": "7f8232485cc07133e24cd64a9e796ce67ecc966a54d385dfb8fda546a6e813af"
     },
     {
       "path": "api/v1/capability-matrix.json",
-      "sha256": "fcf89bd3a366cb25ed785486e98b0e4929795372d346958b0c741dcd1d505eb5"
+      "sha256": "644682763e328191b362b94913d6dbfaa58ee7138f1abe84127d3840bdacc8c0"
     },
     {
       "path": "api/v1/evidence.json",
-      "sha256": "bc92a388a7ed9df73dd62c5b0e528bf99d8e9ae7699d8f205c2f0445b96e7289"
+      "sha256": "cd1f13c96e59884d5cf54a5a8d42ca47534a052e34ed5a74310a2ec8c6ebefba"
     },
     {
       "path": "api/v1/implementations.json",
-      "sha256": "d8d928a69f1e97bc00f4ad2d0a47afcdf61b528f053ad4902e16b04c2c704258"
+      "sha256": "ad00fc13e1414ddabdf1d21c63a3877b6a6473f85bf93e67a5d6dc60ff56302b"
     },
     {
       "path": "api/v1/index.json",
-      "sha256": "0d6412d3f13006db0c9a05f5992fb5a928c79548bd7bc03adfbb3575cebd64c8"
+      "sha256": "9bfbe7d69cd6da9e954208f5719c413349b1a86c0cf9f0cb800f1154de894199"
     },
     {
       "path": "api/v1/model-access.json",
-      "sha256": "74b970da2fe7fceb6224790c089adb51d6850f25c6dbbab218ddb625ffe34cfe"
+      "sha256": "70a05a3c1c6ee9dd432e4c8f8a6add564064e663ed09b27e92016dfa21c8a018"
     },
     {
       "path": "api/v1/plan-entitlements.json",
-      "sha256": "c41d1c3bd3341d748ae1abb5ad236044ae75a7d8ec604e8ebed75a4d9f64abdd"
+      "sha256": "df7c32b5ed915ec9bb8ba9d7db048f1eaa6f316c94f38af8f0061c2daa4d29c6"
     },
     {
       "path": "api/v1/product-comparisons.json",
-      "sha256": "389e9ab1d0e587a68f0e6e970eaa87e64ce3191c98a1842c166dc9d0d62f2956"
+      "sha256": "bf974ec8b88715fa50096c21707a09f0855c3c9240f992c12aaf917a473f1e30"
     },
     {
       "path": "api/v1/products.json",
-      "sha256": "31df12574757a080864325afe4575e03d84c737603b37962de87d1b6557b9873"
+      "sha256": "c0a156ddcde3c3147b9bb41e0c9b53b182cbb7f00c0026a03036a0e4c8de4459"
     },
     {
       "path": "api/v1/providers.json",
-      "sha256": "bf066d90050c6ce063d75365a52e25496de79e45479fa9237fbe3ce65f38fa25"
+      "sha256": "4821565b34d24210553167cca2ac80f902ee5f6e9025fdf9feda77078dac4b46"
     },
     {
       "path": "api/v1/USAGE.md",
@@ -86,7 +86,7 @@
     },
     {
       "path": "assets/data.json",
-      "sha256": "12f22876567030788d1a2ba844f22dcb894181cd77f4119862e374f2459315eb"
+      "sha256": "50e009cdcca84115fcff31edca38a7bf2781dc208d85e4eef8902e4527dd42e8"
     },
     {
       "path": "assets/export.js",
@@ -814,7 +814,7 @@
     },
     {
       "path": "index.xml",
-      "sha256": "21d2e7207927741edd9ca23a43b12fd7045a260d6dc3ccb70e69abb59390c20b"
+      "sha256": "90d05fedfc7a3e0b82ed97ebbeb17b603018fac97b935bf8807313f8805065d5"
     },
     {
       "path": "llms.txt",
