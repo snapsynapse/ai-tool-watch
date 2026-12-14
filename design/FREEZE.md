@@ -26,7 +26,7 @@ After separately authorized delivery, confirm the default branch has the schedul
 - Issue #657, broken links: remains open as an unresolved dated finding. No repair or closure is selected.
 - Retained review-state mismatches, source audit, credibility work, distribution, discovery expansion, TypeSafe, new products, taxonomy and packaging remain held. The historical maintenance queue retains evidence and locators; it is not an implementation mandate.
 - The existing review follow-up was recorded paused by the prior handoff; this session does not resume it or create another scheduler.
-- Preserve local-only b9477a5 and analytics worktree changes in README.md, SECURITY.md, scripts/build.js, tests/posthog.test.js and design/MEASUREMENT.md.
+- Preserve the analytics worktree changes in README.md, SECURITY.md, scripts/build.js, tests/posthog.test.js and design/MEASUREMENT.md. Local-only b9477a5 (three agent rules harvested from memory) was re-checked and applied to CLAUDE.md on 2026-12-14; its branch cc/memory-harvest-2026-11 was then deleted.
 ## Temporary handoff disposition
 Both local handoffs were read and reconciled. Their unique current direction is in INTENT.md and this record; detailed activation evidence remains in SCHEDULED_VERIFICATION_ACTIVATION.md and MAINTENANCE.md. The destinations were read back and validated, and the two main-checkout handoffs were removed. Leave the parser worktree's duplicate untouched because that worktree belongs to a separate session.
 
